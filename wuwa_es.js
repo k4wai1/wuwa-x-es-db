@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2457 · Último tweet: 2026-11-28T04:00:44Z
+ * Tweets: 2458 · Último tweet: 2026-11-29T04:00:19Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-11-28T04:15:04Z",
-    "count": 2457,
+    "updated_at": "2026-11-29T04:15:04Z",
+    "count": 2458,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-11-28T04:00:44Z",
+    "last": "2026-11-29T04:00:19Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30299,6 +30299,31 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HYLwvhzboAAnSP7.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2126888964045033693",
+      "date": "2026-11-29T04:00:19Z",
+      "text": "«Mi vida tranquila comienza hoy. Este es el mañana que les prometí que alcanzaría a ver...»\n\n#WutheringWaves #WutheringWavesES #Lily https://t.co/qULUlPENSX",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2126888964045033693",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYQ6NGpbkAAA7Mt.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYQ6NwwbUAA6noY.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYQ6Oa_bEAAftOU.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYQ6PG-aIAARdc7.jpg"
         }
       ]
     }
