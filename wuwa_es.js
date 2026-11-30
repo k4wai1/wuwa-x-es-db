@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2458 · Último tweet: 2026-11-29T04:00:19Z
+ * Tweets: 2459 · Último tweet: 2026-11-30T03:00:00Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-11-29T04:15:04Z",
-    "count": 2458,
+    "updated_at": "2026-11-30T04:15:03Z",
+    "count": 2459,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-11-29T04:00:19Z",
+    "last": "2026-11-30T03:00:00Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30324,6 +30324,19 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HYQ6PG-aIAARdc7.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2127236172145652116",
+      "date": "2026-11-30T03:00:00Z",
+      "text": "Al combinar distintos ingredientes con cuidado, se pueden crear perfumes únicos.\nLily tiene delante tres frascos recién preparados. ¿Sabrías adivinar quién recibirá cada uno guiándote por su aroma?\n\n#WutheringWaves #WutheringWavesES #Lily https://t.co/ulu7cxPd6b",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2127236172145652116",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYVsWs8bAAAzWsB.jpg"
         }
       ]
     }
