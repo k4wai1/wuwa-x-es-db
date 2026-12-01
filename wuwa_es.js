@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2459 · Último tweet: 2026-11-30T03:00:00Z
+ * Tweets: 2461 · Último tweet: 2026-11-30T11:00:05Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-11-30T04:15:03Z",
-    "count": 2459,
+    "updated_at": "2026-12-01T04:15:10Z",
+    "count": 2461,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-11-30T03:00:00Z",
+    "last": "2026-11-30T11:00:05Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30337,6 +30337,44 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HYVsWs8bAAAzWsB.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2127341884536213525",
+      "date": "2026-11-30T10:00:04Z",
+      "text": "Retrospectiva | Voces de pluma añil - Yangyang: Xuanling\n\nNacida como la segunda hija de una renombrada familia musical de Mingting, gentil pero fuerte, de corazón puro y romántico, desenvaina su espada en nombre de la justicia. Es una «Devota de la Voz» que puede comunicarse con las Corrientes. Anteriormente fue Outrider de los Rangers de Medianoche en Jinzhou, pero ahora sirve como Vigilante Xuan interina de la Fortaleza Xuanfang. Libre como una brisa errante, audaz en su caballería, su vida y su espada solo existen para proteger.\n\n▼Consulta el enlace para más información: https://t.co/Q5uU52KiXe\n\n#WutheringWaves #WutheringWavesES #YangyangXuanling",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2127341884536213525",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYWf52hbAAAha3o.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYWf6nCbUAE6hbe.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYWf7YhbUAA63gj.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYWf8VhbEAAubdE.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2127356989839639038",
+      "date": "2026-11-30T11:00:05Z",
+      "text": "✦ Calendario de diciembre: «Próxima parada: Nueva aventura» ✦\n\n«1 de diciembre. El cielo está despejado. Siento que algo despierta en mi interior cuando un nuevo pasajero sube al tren».\n\n#WutheringWaves #WutheringWavesES #Lily https://t.co/58YLefmrip",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2127356989839639038",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYWgS6ZaQAA36eR.jpg"
         }
       ]
     }
