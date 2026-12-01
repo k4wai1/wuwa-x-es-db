@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2461 · Último tweet: 2026-11-30T11:00:05Z
+ * Tweets: 2462 · Último tweet: 2026-12-01T10:00:02Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-01T04:15:10Z",
-    "count": 2461,
+    "updated_at": "2026-12-01T16:15:05Z",
+    "count": 2462,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-11-30T11:00:05Z",
+    "last": "2026-12-01T10:00:02Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30375,6 +30375,31 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HYWgS6ZaQAA36eR.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2127704264025805148",
+      "date": "2026-12-01T10:00:02Z",
+      "text": "Retrospectiva | Anfitrión de armonía - Suisui\n\nNacida en una familia noble de Mingting, es la joven, a la par que brillante, directora del Gremio de Comercio Zhaoming. Empuñando un abanico de agua, entreteje acuerdos comerciales en el gran tapiz de los negocios y, aunque no sabe esgrima, su maestría financiera cose una paz duradera para el mundo.\n\n▼Consulta el enlace para más información: https://t.co/7DDRonJ8ud\n\n#WutheringWaves #WutheringWavesES #Suisui",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2127704264025805148",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYbwNFObsAE488C.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYbwOp-aEAEi4_T.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYbwPUJawAAAcVL.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYbwP_VaIAAJ_al.jpg"
         }
       ]
     }
