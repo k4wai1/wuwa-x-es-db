@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2462 · Último tweet: 2026-12-01T10:00:02Z
+ * Tweets: 2464 · Último tweet: 2026-12-02T04:00:02Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-01T16:15:05Z",
-    "count": 2462,
+    "updated_at": "2026-12-02T04:15:04Z",
+    "count": 2464,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-01T10:00:02Z",
+    "last": "2026-12-02T04:00:02Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30400,6 +30400,64 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HYbwP_VaIAAJ_al.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2127960953488863349",
+      "date": "2026-12-02T03:00:01Z",
+      "text": "[Versión 3.8 Invocación de Resonadores/armas destacada - Fase Ⅱ]\n\nLas Invocaciones de Resonadores destacadas [Voces de plumaje añilado], [Bendiciones del viento rebosante de rocío] y [Mil futuros reflejados en la nieve], junto con las Invocaciones de armas destacadas [Juramento añil], [Heraldo de luz naciente] y [Ardescarcha], estarán disponibles pronto.\n✦Duración del evento: 03/12/2026 10:00 - 21/12/2026 11:59 (hora del servidor)\n✦Para más información, visita: https://t.co/dqFDIUU0AO\n\n#WutheringWaves #WutheringWavesES",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2127960953488863349",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYcqNf5bYAA-8c6.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYcqO6daoAAJ_zg.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYcqR0nbgAEAU6T.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYcqVqpaQAAmi3s.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYcqYMXbsAAKvBp.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYcqaM7bcAEf5vF.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2127976055546040666",
+      "date": "2026-12-02T04:00:02Z",
+      "text": "Retrospectiva | Diezmo de los Futuros - Hiyuki\n\nOriginaria de Ashinohara, la Miko de la Sakura Llameante ahora está en Lahai-Roi como único miembro de las Fuerzas de Respuesta Especial.\n\n▼Consulta el enlace para más información: https://t.co/spOqocLNC5\n\n#WutheringWaves #WutheringWavesES #Hiyuki",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2127976055546040666",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYcrhSibkAAPCNt.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYcriNjakAAt_LX.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYcrjDRacAASsPy.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYcrj1MboAAKKhe.jpg"
         }
       ]
     }
