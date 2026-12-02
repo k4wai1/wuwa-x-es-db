@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2464 · Último tweet: 2026-12-02T04:00:02Z
+ * Tweets: 2467 · Último tweet: 2026-12-02T10:00:02Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-02T04:15:04Z",
-    "count": 2464,
+    "updated_at": "2026-12-02T16:15:09Z",
+    "count": 2467,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-02T04:00:02Z",
+    "last": "2026-12-02T10:00:02Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30458,6 +30458,61 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HYcrj1MboAAKKhe.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2128036447617696075",
+      "date": "2026-12-02T08:00:00Z",
+      "text": "«Logística Lollo: Preparativos» Evento de comisión destacado\n\nSe rumorea que Maji de Logística Lollo se está preparando para un viaje muy largo. Mientras realizaba los preparativos, se ha acordado de sus viejos amigos y ha organizado un nuevo evento de patrocinio.\nDurante el evento, al completar la campaña, recibirás el agradecimiento de Logística Lollo: «Sello de Lollo». El «Sello de Lollo» puede ser canjeado por el paquete especial «Ayudante de Lollo».\n\n✦Duración del evento✦\n03/12/2026 10:00 - 17/12/2026 03:59 (hora del servidor)\n\n✦Recompensas del evento✦\nAstrita x400, Marea brillante x5, Afinador premium x40, Caja de materiales premium: Tierra de Xuanfang x5, Suministro premium de falsificación: Lahai-Roi x10, Solvente de Cristal x5, Moneda Caparazón x340 000 y otros materiales de mejora.\n\n✦Requisitos de participación✦\nAlcanza el nivel 14 de Unión.\n\n✦Detalles del evento✦\n· Durante el evento, puedes completar Campaña Lollo para obtener un número determinado de Sello de Lollo.\n· Cada Sello de Lollo se puede cambiar por una entrega especial de Ayudante de Lollo.\n· Hay 3 inventarios para las entregas especiales de Ayudante de Lollo. Una vez que recojas todas las entregas de un inventario, se desbloqueará el siguiente inventario.\n· Si ganas el servicio de entrega especial de Lollo Express, puedes reclamar todas las entregas del inventario actual.\n\n※ Una vez finalizado el evento, las Campaña Lollo no finalizadas no estarán disponibles y todos los Sello de Lollo restantes se reciclarán.\n\n#WutheringWaves #WutheringWavesES",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2128036447617696075",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYgz_VrasAA7wxL.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2128051565886075004",
+      "date": "2026-12-02T09:00:05Z",
+      "text": "«Odisea del Yermo Onírico» Evento de combate\n\nHace poco ha aparecido un portal que conduce a una zona desconocida de la Somnolencia. El Portero de marfil te pide que explores esta zona llamada «Yermo Onírico» y averigües la causa de la aparición del portal.\n\n✦Duración del evento✦\n03/12/2026 10:00 - 21/12/2026 03:59 (hora del servidor)\n\n✦Recompensas del evento✦\nAstrita x300, Más allá del Yermo Onírico x1 (Título del evento), Afinador premium x400, Tubo Sellado premium x31, Suministro premium de falsificación: Lahai-Roi x24, Caja de materiales premium: Tierra de Xuanfang x42, Moneda Caparazón x520,000 y otros materiales de mejora.\n\n✦Requisitos de participación✦\nAlcanza el nivel 14 de Unión.\n\n✦Detalles del evento✦\n· En el evento «Odisea del Yermo Onírico», puedes seleccionar 1 personaje principal y 2 personajes secundarios para enfrentarte a una serie de desafíos. El evento consta de múltiples hitos, cada uno con varios nodos. Al comienzo de cada hito, puedes elegir qué sedimentos de sueños llevar a la batalla.\n· El tiempo restante disminuye de forma continua durante cada desafío. Derrotar a enemigos y realizar ciertas acciones en combate otorgan tiempo extra. Cuanto más tiempo te quede al completar el desafío, mayor será tu calificación.\n· Completa los desafíos y objetivos de Viaje personal y Conciencia colectiva para reclamar las recompensas correspondientes. Al completar las tareas indicadas, podrás obtener Astritas y el título del evento «Más allá del Yermo Onírico».\n\n✦Reglas del evento✦\n1. Selecciona 1 personaje principal y 2 personajes secundarios para enfrentarte al desafío. Los secundarios tienen vigor limitado, y cada hito al que entres consumirá una parte.\n2. Completa nodos específicos para subir de nivel a tus personajes y Ecos. Subir de nivel fortalece sus habilidades y aumenta ciertos atributos.\n3. Empiezas con una cantidad determinada de sedimentos y puedes obtener más al completar los nodos designados. Los sedimentos otorgan habilidades activas que se pueden usar en combate.\n4. Realiza varias acciones en combate para ganar tiempo adicional. El desafío termina cuando el tiempo restante llega a 0. Derrota a los enemigos lo más rápido posible mientras ganas tiempo adicional.\n5. Los jugadores se clasifican por separado para cada personaje principal según su tiempo de finalización. Consulta tu posición en el ranking del servidor y en el de tus amigos.\n6. En este modo, dos personajes distintos no pueden usar la misma arma ni el mismo Eco. Si un personaje lleva equipada un arma o un Eco que ya utiliza otro personaje registrado en el guardado actual, no podrás iniciar el desafío.\n\n#WutheringWaves #WutheringWavesES",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2128051565886075004",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYg0iZGbkAA2vYe.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2128066651790741755",
+      "date": "2026-12-02T10:00:02Z",
+      "text": "Wuthering Waves Resumen de los próximos eventos de la versión 3.8\n\n¡Trae la información sobre los próximos eventos de la versión 3.8 para el Errante!\n\n#WutheringWaves #WutheringWavesES https://t.co/uNqhuc0k2W",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2128066651790741755",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYg08FJbUAAdxd3.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYg09SGbwAAjrXT.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYg0-CJaIAA3Lz4.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYg0_l5aUAA8Z8u.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYg1AYYbEAAFkz1.jpg"
         }
       ]
     }
