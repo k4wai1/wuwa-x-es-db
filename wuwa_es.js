@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2467 · Último tweet: 2026-12-02T10:00:02Z
+ * Tweets: 2469 · Último tweet: 2026-12-03T04:00:00Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-02T16:15:09Z",
-    "count": 2467,
+    "updated_at": "2026-12-03T04:15:05Z",
+    "count": 2469,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-02T10:00:02Z",
+    "last": "2026-12-03T04:00:00Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30513,6 +30513,32 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HYg1AYYbEAAFkz1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2128323338552619062",
+      "date": "2026-12-03T03:00:00Z",
+      "text": "«Por ahora... quiero estar a tu lado. Juntos podemos proteger mucho más».\n\n#WutheringWaves #WutheringWavesES #YangyangXuanling https://t.co/7dbqvbWgYS",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2128323338552619062",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYg32aebwAAcLcW.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2128338435848962287",
+      "date": "2026-12-03T04:00:00Z",
+      "text": "«Quiero un mundo vivo y próspero, y en ti veo la posibilidad de hacerlo realidad.\nAsí que, si quieres... acompáñame en este camino».\n\n#WutheringWaves #WutheringWavesES #Suisui https://t.co/p1faZvaMoK",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2128338435848962287",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYg4Dy4bEAAo_f0.jpg"
         }
       ]
     }
