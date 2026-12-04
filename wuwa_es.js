@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2469 · Último tweet: 2026-12-03T04:00:00Z
+ * Tweets: 2471 · Último tweet: 2026-12-04T03:05:00Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-03T04:15:05Z",
-    "count": 2469,
+    "updated_at": "2026-12-04T05:53:16Z",
+    "count": 2471,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-03T04:00:00Z",
+    "last": "2026-12-04T03:05:00Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30539,6 +30539,32 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HYg4Dy4bEAAo_f0.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2128685741827817815",
+      "date": "2026-12-04T03:00:04Z",
+      "text": "Capítulo del año de Wuthering Waves revelado. La tan esperada transmisión en vivo de la Versión 4.0 de Wuthering Waves se emitirá el 11/12/2026 a las 12:00 (UTC+1).\n►Ver en Youtube: https://t.co/QwTL35Ta1i\n►Ver en Twitch: https://t.co/3gcGwtdEKa\n\n🎁Sigue a @WW_ES_Official y https://t.co/ugI5TkoD52",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2128685741827817815",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYor7sDbIAAOnix.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2128686983212130401",
+      "date": "2026-12-04T03:05:00Z",
+      "text": "Registro Especial de Wuthering Waves | El pasado de la Federación\n\nTuve un sueño, uno que terminó con una caída.\n\nProducción de animación: StudioTumble \u0026 Flint Sugar\n\n¡Wuthering Waves: Embers of the Everbright — Capítulo del año estará disponible el 22 de diciembre! ¡Rumbo a la Nueva Federación, Errantes!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2128686983212130401",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2128562583053713408/vid/avc1/1920x818/WO2cJMRvafI_csVn.mp4?tag=29"
         }
       ]
     }
