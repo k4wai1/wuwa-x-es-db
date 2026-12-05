@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2471 · Último tweet: 2026-12-04T03:05:00Z
+ * Tweets: 2472 · Último tweet: 2026-12-05T03:00:04Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-04T05:53:16Z",
-    "count": 2471,
+    "updated_at": "2026-12-05T04:15:04Z",
+    "count": 2472,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-04T03:05:00Z",
+    "last": "2026-12-05T03:00:04Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30565,6 +30565,19 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2128562583053713408/vid/avc1/1920x818/WO2cJMRvafI_csVn.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2129048129290883555",
+      "date": "2026-12-05T03:00:04Z",
+      "text": "«¡WUWA! Errante» — ¿Nube de azúcar?\n\nLo esponjoso parece comestible... ¡Es tan blandita que me la quiero comer!\n\nCómic de cuatro viñetas por: @parang9494\n\n#WutheringWaves #WutheringWavesES #Lily https://t.co/HwCPt4NAhg",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2129048129290883555",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYsI5dAbUAADest.jpg"
         }
       ]
     }
