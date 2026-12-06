@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2472 · Último tweet: 2026-12-05T03:00:04Z
+ * Tweets: 2473 · Último tweet: 2026-12-06T03:00:03Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-05T04:15:04Z",
-    "count": 2472,
+    "updated_at": "2026-12-06T04:15:04Z",
+    "count": 2473,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-05T03:00:04Z",
+    "last": "2026-12-06T03:00:03Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30578,6 +30578,19 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HYsI5dAbUAADest.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2129410512551346266",
+      "date": "2026-12-06T03:00:03Z",
+      "text": "«Donde lleve el viento» Evento de registro destacado\n\n✦Duración del evento✦\n07/12/2026 04:00 - 21/12/2026 03:59 (hora del servidor)\n\n✦Requisitos de participación✦\nAlcanza el nivel 8 de Unión.\n\n✦Detalles del evento✦\n- Durante el evento, inicia sesión diariamente para recoger las recompensas correspondientes del día desde la página del evento.\n- Las recompensas no reclamadas al finalizar el evento se enviarán automáticamente a tu correo dentro del juego si inicias sesión en los siguientes 30 días.\n\n#WutheringWaves #WutheringWavesES",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2129410512551346266",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HYsJJlnbkAAZeZQ.jpg"
         }
       ]
     }
