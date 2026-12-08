@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2473 · Último tweet: 2026-12-06T03:00:03Z
+ * Tweets: 2475 · Último tweet: 2026-12-08T04:00:01Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-06T04:15:04Z",
-    "count": 2473,
+    "updated_at": "2026-12-08T04:15:04Z",
+    "count": 2475,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-06T03:00:03Z",
+    "last": "2026-12-08T04:00:01Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30591,6 +30591,36 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HYsJJlnbkAAZeZQ.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2130135297803329632",
+      "date": "2026-12-08T03:00:05Z",
+      "text": "Antropoceno de poslamento: Espejo integral para historiadores — Preludio a la Nueva Federación I\n\nLa Nueva Federación es un país construido sobre las ruinas de la Guerra de los Resonadores, donde el comercio, la tecnología y la industria prosperan. Aquí, el capital impulsa el crecimiento de las ciudades, la tecnología transforma la vida cotidiana y la libertad y la ambición se unen para hacer avanzar este «nuevo mundo».\nAntes de poner un pie en la Nueva Federación, ¿qué tal si echamos un vistazo a todo lo que nos espera?\n\n#WutheringWaves #WutheringWavesES #NewFederation",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2130135297803329632",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HY8i-rJbIAApJ6w.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HY8i-rEbIAAGyWf.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2130150379426103472",
+      "date": "2026-12-08T04:00:01Z",
+      "text": "El banquete está a punto de comenzar... Entra, honorable visitante.\n\nWuthering Waves: Embers of the Everbright — Capítulo del año llegará pronto. La tan esperada transmisión en vivo de la Versión 4.0 de Wuthering Waves se emitirá el 11/12/2026 a las 12:00 (UTC+1).\n► Ver en Youtube: https://t.co/oYlyZFYQBA\n► Ver en Twitch: https://t.co/JhPOd1m895\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2130150379426103472",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2130136418303561728/vid/avc1/1080x1920/qZ3E7VVfFth7DMZp.mp4?tag=29"
         }
       ]
     }
