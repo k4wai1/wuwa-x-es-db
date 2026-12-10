@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2477 · Último tweet: 2026-12-09T04:00:01Z
+ * Tweets: 2478 · Último tweet: 2026-12-10T04:00:00Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-09T04:15:04Z",
-    "count": 2477,
+    "updated_at": "2026-12-10T04:15:04Z",
+    "count": 2478,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-09T04:00:01Z",
+    "last": "2026-12-10T04:00:00Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30647,6 +30647,19 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2130346968052621312/vid/avc1/1080x1920/WGI7qFrAmcDHtZOg.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2130875150774186055",
+      "date": "2026-12-10T04:00:00Z",
+      "text": "El mechatraje prototipo te espera, nombre en código: Exotraje.\n\nWuthering Waves: Embers of the Everbright — Capítulo del año llegará pronto. La tan esperada transmisión en vivo de la Versión 4.0 de Wuthering Waves se emitirá el 11/12/2026 a las 12:00 (UTC+1).\n► Ver en Youtube: https://t.co/oYlyZFYQBA\n► Ver en Twitch: https://t.co/JhPOd1m895\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2130875150774186055",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2130683754280894464/vid/avc1/1080x1920/0ctAoy8DCJ5Dnsjr.mp4?tag=29"
         }
       ]
     }
