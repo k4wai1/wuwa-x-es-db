@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2478 · Último tweet: 2026-12-10T04:00:00Z
+ * Tweets: 2480 · Último tweet: 2026-12-11T03:00:03Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-10T04:15:04Z",
-    "count": 2478,
+    "updated_at": "2026-12-11T04:15:06Z",
+    "count": 2480,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-10T04:00:00Z",
+    "last": "2026-12-11T03:00:03Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30662,6 +30662,26 @@ var WUWA_ES = {
           "url": "https://video.twimg.com/amplify_video/2130683754280894464/vid/avc1/1080x1920/0ctAoy8DCJ5Dnsjr.mp4?tag=29"
         }
       ]
+    },
+    {
+      "id": "2131207346907152628",
+      "date": "2026-12-11T02:00:02Z",
+      "text": "Vídeo promocional de Wuthering Waves para TGA 2026 | Exotraje completamente cargado\n\n¡No te pierdas la presentación de la Nueva Federación a las 12:00 (UTC+1)!\n► Ver en Youtube: https://t.co/oYlyZFYQBA\n► Ver en Twitch: https://t.co/JhPOd1m895\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2131207346907152628",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2131047276592431104/vid/avc1/1920x1080/AMS3YvbJe95E75fZ.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2131222453149921562",
+      "date": "2026-12-11T03:00:03Z",
+      "text": "La tan esperada transmisión en vivo de la Versión 4.0 de Wuthering Waves se emitirá hoy a las 12:00 (UTC+1).\n►Ver en Youtube: https://t.co/oYlyZFYiM2\n►Ver en Twitch: https://t.co/JhPOd1lAjx\n\nConéctate para descubrir las últimas novedades y revelaciones de la Versión 4.0.\n¡No te pierdas la transmisión en vivo y sé de los primeros en echar un vistazo a lo que está por venir!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #WuwaSpecialBroadcast",
+      "type": "TEXTO",
+      "url": "https://x.com/WW_ES_Official/status/2131222453149921562"
     }
   ]
 };
