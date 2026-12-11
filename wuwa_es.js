@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2480 · Último tweet: 2026-12-11T03:00:03Z
+ * Tweets: 2488 · Último tweet: 2026-12-11T13:05:00Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-11T04:15:06Z",
-    "count": 2480,
+    "updated_at": "2026-12-11T16:15:24Z",
+    "count": 2488,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-11T03:00:03Z",
+    "last": "2026-12-11T13:05:00Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30545,7 +30545,7 @@ var WUWA_ES = {
     {
       "id": "2128685741827817815",
       "date": "2026-12-04T03:00:04Z",
-      "text": "Capítulo del año de Wuthering Waves revelado. La tan esperada transmisión en vivo de la Versión 4.0 de Wuthering Waves se emitirá el 11/12/2026 a las 12:00 (UTC+1).\n►Ver en Youtube: https://t.co/QwTL35Ta1i\n►Ver en Twitch: https://t.co/3gcGwtdEKa\n\n🎁Sigue a @WW_ES_Official y https://t.co/ugI5TkoD52",
+      "text": "Capítulo del año de Wuthering Waves revelado. La tan esperada transmisión en vivo de la Versión 4.0 de Wuthering Waves se emitirá el 11/12/2026 a las 12:00 (UTC+1).\n►Ver en Youtube: https://t.co/oYlyZFYiM2\n►Ver en Twitch: https://t.co/JhPOd1lAjx\n\n🎁Sigue a @WW_ES_Official y retuitea esta publicación. Se elegirán 5 ganadores para una tarjeta regalo digital de $50.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #WuwaSpecialBroadcast",
       "type": "IMAGEN",
       "url": "https://x.com/WW_ES_Official/status/2128685741827817815",
       "media": [
@@ -30682,6 +30682,120 @@ var WUWA_ES = {
       "text": "La tan esperada transmisión en vivo de la Versión 4.0 de Wuthering Waves se emitirá hoy a las 12:00 (UTC+1).\n►Ver en Youtube: https://t.co/oYlyZFYiM2\n►Ver en Twitch: https://t.co/JhPOd1lAjx\n\nConéctate para descubrir las últimas novedades y revelaciones de la Versión 4.0.\n¡No te pierdas la transmisión en vivo y sé de los primeros en echar un vistazo a lo que está por venir!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #WuwaSpecialBroadcast",
       "type": "TEXTO",
       "url": "https://x.com/WW_ES_Official/status/2131222453149921562"
+    },
+    {
+      "id": "2131328152383394296",
+      "date": "2026-12-11T10:00:04Z",
+      "text": "¡La tan esperada transmisión en vivo de la Versión 4.0 de Wuthering Waves será en una hora! ¡No te lo pierdas!\n►Ver en YouTube: https://t.co/QwTL35THQQ\n►Ver en Twitch: https://t.co/3gcGwteczI\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #WuwaSpecialBroadcast",
+      "type": "TEXTO",
+      "url": "https://x.com/WW_ES_Official/status/2131328152383394296"
+    },
+    {
+      "id": "2131348267917308290",
+      "date": "2026-12-11T11:20:00Z",
+      "text": "Vista previa geográfica de Wuthering Waves Versión 4.0\n\n¡Wuthering Waves: Embers of the Everbright — Capítulo del año se lanzará el 22 de diciembre!\n\nCon la nueva región «Nueva Federación: Sierra Búfalo» pronto disponible en la próxima actualización de la Versión 4.0, ¡tomemos un momento para explorar lo que tiene para ofrecer!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2131348267917308290",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2131338844184420352/vid/avc1/2340x1080/T2VJab1U1QETaZH1.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2131353301790945402",
+      "date": "2026-12-11T11:40:00Z",
+      "text": "Aproximándome a Sierra Búfalo. Detección de DT en curso.\n\nTransmitiendo datos de DT de Sierra Búfalo, Nueva Federación. Sincronista, no bajes la guardia mientras exploras.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 https://t.co/7WLZeUgSd7",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2131353301790945402",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2131339825416712192/vid/avc1/1920x1080/sHOeqCAkQVXnBoWk.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2131368400962351341",
+      "date": "2026-12-11T12:40:00Z",
+      "text": "¡Wuthering Waves Versión 4.0 «Vuelta a casa al ocaso, entre cicatrices» se lanzará el 22 de diciembre!\n\nSigue las redes sociales oficiales de Wuthering Waves para más detalles.\n\n#WutheringWaves #WutheringWavesES #WuwaSpecialBroadcast https://t.co/ROxYKF1TKI",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2131368400962351341",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZQL0zKasAAgtaQ.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2131369660146688355",
+      "date": "2026-12-11T12:45:00Z",
+      "text": "Resumen del regreso de las Invocaciones de colaboración Wuthering Waves x Cyberpunk: Edgerunners\n\nLa Invocación de colaboración de Wuthering Waves x Cyberpunk: Edgerunners, la tienda del Coral ilusorio y la Afinación de los dulces sueños estarán disponibles en la Versión 4.0: Vuelta a casa al ocaso, entre cicatrices. Aquí tienes un resumen de este esperado regreso de la colaboración. ¡No te lo pierdas!\n\n#WutheringWaves #WutheringWavesES #Edgerunners",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2131369660146688355",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZQMIW2bIAA9nHu.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZQOcYUbsAEDBlM.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZQOdGgbEAEkeBM.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZQOeAuacAAI56U.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZQOe15bAAAhjuj.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2131370917049856308",
+      "date": "2026-12-11T12:50:00Z",
+      "text": "Avance de la versión 4.0 de Wuthering Waves\n\n¡Wuthering Waves: Embers of the Everbright — Capítulo del año se lanzará el 22 de diciembre! Aquí tenéis un adelanto de qué os espera en la próxima actualización.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 https://t.co/JNX1GQSuYQ",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2131370917049856308",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2131348131828899841/vid/avc1/1920x1080/qY1FxrwieTjYTOr0.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2131372175672103317",
+      "date": "2026-12-11T12:55:00Z",
+      "text": "Tráiler oficial de Wuthering Waves : Embers of the Everbright | TIME TO DREAM\n\nCorre hacia el sol. Esto acaba de empezar. \nPerseguimos la verdad, atravesando bellas mentiras.\nLo vi al final del sueño.\nAl final... no estamos solos.\n\n¡Wuthering Waves: Embers of the Everbright — https://t.co/hhC9zcZHmv",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2131372175672103317",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2131342174675677184/vid/avc1/2340x1080/3TsAD1k_8xYI9ddZ.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2131374692829462876",
+      "date": "2026-12-11T13:05:00Z",
+      "text": "Regalo de agradecimiento: Wuthering Waves supera los 120 millones de descargas\n\nQuerido/a Errante:\n\nDesde el lanzamiento mundial de Wuthering Waves, hemos superado los 120 millones de descargas en todo el mundo. ¡Este hito no habría sido posible sin tu apoyo!\nPara expresarte nuestro más sincero agradecimiento por habernos acompañado durante todo este tiempo, te enviaremos un regalo conmemorativo al correo del juego.\n\n✦ Recompensa: Astrita ×800\n✦ Fecha de envío: 11/12/2026 a las 20:20 (UTC+8)\n✦ Requisitos para reclamarla: Haber alcanzado el nivel de Unión 2 y desbloqueado la función [Correo]. Podrás reclamar la recompensa hasta el 31/12/2026 a las 23:59 (UTC+8).\n\nEl fuego estelar resplandece y la luna brilla. Las alegrías, las tristezas y las esperanzas que atesoramos resuenan gracias a ti.\nLas brasas aún arden. Las huellas y los anhelos que hemos compartido iluminarán nuestro camino hacia un nuevo amanecer.\n\n#WutheringWaves #WutheringWavesES",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2131374692829462876",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZQO9wbbsAAwrgI.jpg"
+        }
+      ]
     }
   ]
 };
