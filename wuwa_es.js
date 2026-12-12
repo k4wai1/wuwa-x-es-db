@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2488 · Último tweet: 2026-12-11T13:05:00Z
+ * Tweets: 2495 · Último tweet: 2026-12-12T11:00:04Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-11T16:15:24Z",
-    "count": 2488,
+    "updated_at": "2026-12-12T16:15:11Z",
+    "count": 2495,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-11T13:05:00Z",
+    "last": "2026-12-12T11:00:04Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30794,6 +30794,91 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HZQO9wbbsAAwrgI.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2131569736051765743",
+      "date": "2026-12-12T02:00:02Z",
+      "text": "Boletín de la Nueva Federación | Bienvenidos a Viejo Edén\n\nEntre cascadas de vino espumoso, los festines del deseo jamás terminan.\n¡Distinguidos invitados, sed bienvenidos a Viejo Edén!\n\n¡Wuthering Waves: Embers of the Everbright — Capítulo del año se lanzará el 22 de diciembre!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2131569736051765743",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2131379208148660224/vid/avc1/2340x1080/addSyUJJrk_w38_E.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2131584841632112835",
+      "date": "2026-12-12T03:00:03Z",
+      "text": "Boletín de la Nueva Federación | Tiros, sabor local y una sheriff honoraria\n\n¿Te preocupa cruzarte con algún alborotador de Ashridge? ¡No temas! La sheriff siempre está dispuesta a echarte una mano.\n\nProtagonista: Lucielle (sheriff honoraria)\nProducción: Oficina del Sheriff de Roca Búfalo\n\n¡Wuthering Waves: Embers o f the Everbright — Capítulo del año se lanzará el 22 de diciembre!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2131584841632112835",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2131383015528161280/vid/avc1/1920x1080/iK1VK4I5OHnmXQOz.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2131599931958075509",
+      "date": "2026-12-12T04:00:01Z",
+      "text": "Wuthering Waves EP 4.0 «TIME TO DREAM» lo presentan dos músicos invitados por la Asociación de Pioneros, ALI y Lotus Juice, y pronto estará disponible en las plataformas de música. ¡Disfruta de este cautivador viaje de sonidos resonantes!\n► https://t.co/OtNqeIbN38\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "TEXTO",
+      "url": "https://x.com/WW_ES_Official/status/2131599931958075509"
+    },
+    {
+      "id": "2131630134792704461",
+      "date": "2026-12-12T06:00:02Z",
+      "text": "Wuthering Waves: Embers of the Everbright — El capítulo del año estará disponible el 22 de diciembre. ¡La fase 2 del evento web «Anécdotas de la Nueva Federación» ya está disponible!\n▶ ¡Regístrate durante 7 días para conseguir Astritas y desbloquear anécdotas nuevas en la Nueva Federación!\n▶ Completa las tareas del evento para ganar intentos de extracción y recompensas dentro del juego, ¡entre ellas, Astritas!\n\nPágina del evento: https://t.co/sjZiXpIL80\nLa preinscripción para Capítulo del año sigue abierta. ¡No olvides preinscribirte para la nueva versión e iniciar sesión tras su lanzamiento para ganar 100 Astritas!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2131630134792704461",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZUH-AAbkAADYPr.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2131660324508242420",
+      "date": "2026-12-12T08:00:00Z",
+      "text": "«Resonancia de la cuerda sonora» Evento de dobles materiales de Eco\n\nEl fenómeno de Erosionda está provocando desbordamientos de energía en los Campos Tácitos...\nUsa la Placa Ondulada para conseguir recompensas aún mejores de las Flores de tacetita.\n\n✦Duración del evento✦\n14/12/2026 04:00 - 21/12/2026 03:59 (hora del servidor)\n\n✦Requisitos de participación✦\nAlcanza el nivel 19 de Unión.\n\n✦Detalles del evento✦\n1. Completa desafíos de supresión tácita durante el evento y usa Placas Onduladas para obtener las recompensas dobles.\n2. Durante «Resonancia de la cuerda sonora», puedes recoger las recompensas dobles 3 veces al día. Puedes consultar en la pantalla del evento la asignación de recompensas dobles que queda.\n3. Durante «Resonancia de la cuerda sonora», las recompensas dobles se reinician cada día a las 04:00 (hora del servidor).\n\n#WutheringWaves #WutheringWavesES",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2131660324508242420",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZQy_LlaoAABDqH.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2131675423683510569",
+      "date": "2026-12-12T09:00:00Z",
+      "text": "Antropoceno de poslamento: Amenazas — Colección de Ecos medianos y pequeños en Nueva Federación: Sierra Búfalo\n\nUnas DT marcadas por la temporada de tormentas, reliquias de una época pasada que vuelven a despertar, y unas Disonancias Tácitas sintéticas, creadas por humanos, contribuyen al peculiar ecosistema de la Nueva Federación.\n\n▼Consulta el enlace para más información: https://t.co/YIYOBFk5b3\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2131675423683510569",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZQzOsWa0AAFkJv.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2131705638484951526",
+      "date": "2026-12-12T11:00:04Z",
+      "text": "Boletín de la Nueva Federación | Limitador de Resonancia: del conflicto a la unidad\n\nSin lugar a dudas, el Limitador de Resonancia allanará el camino hacia una mayor armonía: un mañana en el que todos tengamos cabida.\n\n¡Wuthering Waves: Embers of the Everbright — Capítulo del año se lanzará el 22 de diciembre!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2131705638484951526",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2131385237431259136/vid/avc1/1920x1080/Y5josAUPVasVqwPb.mp4?tag=29"
         }
       ]
     }
