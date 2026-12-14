@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2495 · Último tweet: 2026-12-12T11:00:04Z
+ * Tweets: 2496 · Último tweet: 2026-12-14T03:00:00Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-12T16:15:11Z",
-    "count": 2495,
+    "updated_at": "2026-12-14T04:15:05Z",
+    "count": 2496,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-12T11:00:04Z",
+    "last": "2026-12-14T03:00:00Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30879,6 +30879,31 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2131385237431259136/vid/avc1/1920x1080/Y5josAUPVasVqwPb.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2132309604684149235",
+      "date": "2026-12-14T03:00:00Z",
+      "text": "¡Nuevo Modo Resonancia revelado | Concordia de Tonalidad!\n\nTras la actualización de la versión 4.0, algunos Resonadores tendrán acceso a un nuevo Modo Resonancia: Concordia de Tonalidad. ¡Descubre un adelanto ahora!\n\n#WutheringWaves #WutheringWavesES https://t.co/fZSUpu5oqQ",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2132309604684149235",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZUIlxbbQAAT5mu.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZUImiwaEAAFA4Z.jpg"
+        },
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/tweet_video/HZUIlzvawAAUfH7.mp4"
+        },
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/tweet_video/HZUInmkbUAA4SfU.mp4"
         }
       ]
     }
