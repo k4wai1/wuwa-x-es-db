@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2496 · Último tweet: 2026-12-14T03:00:00Z
+ * Tweets: 2498 · Último tweet: 2026-12-15T03:00:04Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-14T04:15:05Z",
-    "count": 2496,
+    "updated_at": "2026-12-15T04:15:05Z",
+    "count": 2498,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-14T03:00:00Z",
+    "last": "2026-12-15T03:00:04Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30904,6 +30904,32 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/tweet_video/HZUInmkbUAA4SfU.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2132656898516119852",
+      "date": "2026-12-15T02:00:02Z",
+      "text": "Mantenimiento de la vers. 4.0\n\nQuerido/a Errante:\n\nCon el fin de ofrecerte nuevos contenidos y una mejor experiencia de juego, realizaremos una serie de tareas de mantenimiento y actualización de la versión 4.0 «Vuelta a casa al ocaso, entre cicatrices».\nDurante el periodo de mantenimiento de los servidores, no podrás iniciar sesión en el juego, así que ten en cuenta el horario. La actualización tiene una gran cantidad de recursos, por lo que te recomendamos que utilices una red wifi para descargar la actualización. Agradecemos tu comprensión y te pedimos disculpas por las molestias ocasionadas.\n\n[Hora de mantenimiento y compensación]\n✦ Horario del mantenimiento y actualización: 22/12/2026 04:00 - 22/12/2026 11:00 (UTC +8)\n✦ Compensación por mantenimiento y actualización: Astrita x300, Solvente de Cristal x2\n✦ Requisitos para obtener la compensación: Crea un personaje y desbloquea la función [Correo] antes del 22/12/2026 a las 04:00 (UTC +8). Podrás recoger la compensación antes del lanzamiento de la versión siguiente.\n※ En caso de que se prolongue el mantenimiento, el equipo de desarrollo publicará un nuevo aviso y ajustará la compensación en consecuencia.\n\n▼Consulta el enlace para más información: https://t.co/q2sDxW48qX\n\n#WutheringWaves #WutheringWavesES",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2132656898516119852",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZgF_xeasAEV_xF.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2132672006881697983",
+      "date": "2026-12-15T03:00:04Z",
+      "text": "Registro Especial de Wuthering Waves | Compromiso con el mañana\n\nConstruir. Moldear. Prosperar.\n\n¡Wuthering Waves: Embers of the Everbright — Capítulo del año estará disponible el 22 de diciembre! ¡Rumbo a la Nueva Federación, Errantes!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2132672006881697983",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2132461567774220288/vid/avc1/2340x1080/TN8z4AYSsF7oSjvq.mp4?tag=29"
         }
       ]
     }
