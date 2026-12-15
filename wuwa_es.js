@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2498 · Último tweet: 2026-12-15T03:00:04Z
+ * Tweets: 2502 · Último tweet: 2026-12-15T11:00:00Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-15T04:15:05Z",
-    "count": 2498,
+    "updated_at": "2026-12-15T16:17:25Z",
+    "count": 2502,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-15T03:00:04Z",
+    "last": "2026-12-15T11:00:00Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30930,6 +30930,94 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2132461567774220288/vid/avc1/2340x1080/TN8z4AYSsF7oSjvq.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2132702197045743865",
+      "date": "2026-12-15T05:00:02Z",
+      "text": "Antropoceno de poslamento: Espejo integral para historiadores — Preludio a la Nueva Federación, parte II\n \nLa Nueva Federación es un país construido sobre las ruinas de la Guerra de los Resonadores, donde el comercio, la tecnología y la industria prosperan. Aquí, el capital impulsa el crecimiento de las ciudades, la tecnología transforma la vida cotidiana y la libertad y la ambición se unen para hacer avanzar este «nuevo mundo».\nErrantes, antes de poner un pie en la Nueva Federación, ¿qué tal si echáis un vistazo a todo lo que os espera?\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2132702197045743865",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZgIk8ZaYAACQpr.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZgImEaaUAAbxcA.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZgInIsaAAADl5C.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZgIn_VbkAAPlRi.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZgIovva8AAS6cp.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZgIpYGaIAE7aH5.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZgIqJEboAA-by0.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2132777690818330715",
+      "date": "2026-12-15T10:00:01Z",
+      "text": "Nuevo vehículo revelado | Exotraje\n\n¡Pronto estará disponible uno nuevo vehículo para tus aventuras por Nueva Federación: la moto de expedición. Echemos un vistazo a sus prestaciones y capacidades!\n\n▼Consulta el enlace para más información: https://t.co/vxasHcrACV\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2132777690818330715",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZj7lqGaUAA-6wj.jpg"
+        },
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/tweet_video/HZj7nblbcAAy8TB.mp4"
+        },
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/tweet_video/HZj7oMzagAEBRo1.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2132785239046975901",
+      "date": "2026-12-15T10:30:00Z",
+      "text": "➤➤➤Correo de la Asociación de Pioneros | Tendencias de hoy\n\n¡Ya está disponible la última lista de PillBoard! ¡No os perdáis las reseñas de PIBO!\n¡Sumergíos en una utopía musical con PIBO!\n\nLa filial de la Asociación de Pioneros en la Nueva Federación sigue comprometida a informar de forma imparcial y objetiva desde la Nueva Federación.\nLeer más \u003e\u003e\u003e\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2132785239046975901",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZj8IB9aIAAP5Jf.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZj8JPKasAA_cAz.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2132792786252693596",
+      "date": "2026-12-15T11:00:00Z",
+      "text": "Espinas de la ambición\nJuega tus cartas en esta escalera construida a base de poder y reglas.\n\n¡Wuthering Waves: Embers of the Everbright — Capítulo del año se lanzará el 22 de diciembre!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna https://t.co/kQna4bND9p",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2132792786252693596",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZj8bqJakAA5nTw.jpg"
         }
       ]
     }
