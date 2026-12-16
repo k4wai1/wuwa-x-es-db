@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2502 · Último tweet: 2026-12-15T11:00:00Z
+ * Tweets: 2503 · Último tweet: 2026-12-16T02:00:01Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-15T16:17:25Z",
-    "count": 2502,
+    "updated_at": "2026-12-16T07:29:47Z",
+    "count": 2503,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-15T11:00:00Z",
+    "last": "2026-12-16T02:00:01Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31018,6 +31018,19 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HZj8bqJakAA5nTw.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2133019282111955154",
+      "date": "2026-12-16T02:00:01Z",
+      "text": "La Nueva Federación llama Ⅵ\n\n(๑˙³˙๑)*⁾⁾⁾⁾⁾⁾\n\n✦ Wuthering Waves: Embers of the Everbright — Capítulo del año llega en 6 días ✦\nEl 22 de diciembre, las brasas eternas volverán a brillar. https://t.co/Oyn5hNRJbk",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2133019282111955154",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZleBs5bQAA3uTl.jpg"
         }
       ]
     }
