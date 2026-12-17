@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2507 · Último tweet: 2026-12-17T03:00:04Z
+ * Tweets: 2509 · Último tweet: 2026-12-17T11:00:05Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-17T04:15:09Z",
-    "count": 2507,
+    "updated_at": "2026-12-17T16:15:04Z",
+    "count": 2509,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-17T03:00:04Z",
+    "last": "2026-12-17T11:00:05Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31083,6 +31083,32 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2133165122499796993/vid/avc1/1080x1920/1baDAKd74Q8gmQeT.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2133502467644002728",
+      "date": "2026-12-17T10:00:01Z",
+      "text": "Vista previa de nueva región Ⅱ | ¡Nueva Federación: Sierra Búfalo, próximamente!\n¡Echa un primer vistazo a sus monstruos y jugabilidad!\n\n▼Consulta el enlace para más información: https://t.co/R7sbAq5Bop\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 https://t.co/bQMChpr2e3",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2133502467644002728",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZuDTeqbIAATOYy.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2133517583441612906",
+      "date": "2026-12-17T11:00:05Z",
+      "text": "Señora de Edén\nSube la apuesta: que tus sueños de vanidad y delirio no desaparezcan.\n\n¡Wuthering Waves: Embers of the Everbright — Capítulo del año se lanzará el 22 de diciembre!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna https://t.co/xN71KHmEGu",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2133517583441612906",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZuDpTJbkAA7Z6k.jpg"
         }
       ]
     }
