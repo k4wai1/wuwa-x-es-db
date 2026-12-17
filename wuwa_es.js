@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2503 · Último tweet: 2026-12-16T02:00:01Z
+ * Tweets: 2507 · Último tweet: 2026-12-17T03:00:04Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-16T07:29:47Z",
-    "count": 2503,
+    "updated_at": "2026-12-17T04:15:09Z",
+    "count": 2507,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-16T02:00:01Z",
+    "last": "2026-12-17T03:00:04Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31031,6 +31031,58 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HZleBs5bQAA3uTl.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2133140097004351897",
+      "date": "2026-12-16T10:00:05Z",
+      "text": "Vista previa de nueva región I | ¡Nueva Federación: Sierra Búfalo, próximamente!\n¡Echa un primer vistazo a sus paisajes y eventos!\n\n▼Consulta el enlace para más información: https://t.co/B0KqjxrP2A\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 https://t.co/vK8jNuiVFX",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2133140097004351897",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZpFZ8baMAErtu6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2133155201112527075",
+      "date": "2026-12-16T11:00:06Z",
+      "text": "Festines del deseo\nEntrégate al placer en este codicioso festín carmesí que no conoce fin.\n\n¡Wuthering Waves: Embers of the Everbright — Capítulo del año se lanzará el 22 de diciembre!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna https://t.co/YKikLV4fOL",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2133155201112527075",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZpGp_2aEAEowJb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2133381671223197846",
+      "date": "2026-12-17T02:00:01Z",
+      "text": "La Nueva Federación llama Ⅴ\n\n«Es hora de ponernos en marcha».\n\nWuthering Waves: Embers of the Everbright — Capítulo del año llega en 5 días \nEl 22 de diciembre, las brasas eternas volverán a brillar. https://t.co/KKTFICkwb0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2133381671223197846",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZqGFRWbUAADatw.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2133396783115976738",
+      "date": "2026-12-17T03:00:04Z",
+      "text": "«Antropoceno de poslamento: Estrellas entrelazadas» Exposición del Resonador | Anna\n\n«Las flores florecen y caen, pero el deseo brota eternamente. ¿Tomarás mi mano y bailarás conmigo?»\n\n▼Consulta el enlace para más información: https://t.co/jskyAgB7Ux\n\n*La calidad del GIF puede estar comprimida. Consulta el metraje del juego para ver el rendimiento real.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2133396783115976738",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2133165122499796993/vid/avc1/1080x1920/1baDAKd74Q8gmQeT.mp4?tag=29"
         }
       ]
     }
