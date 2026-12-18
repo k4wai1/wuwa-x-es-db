@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2509 · Último tweet: 2026-12-17T11:00:05Z
+ * Tweets: 2512 · Último tweet: 2026-12-18T03:05:00Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-17T16:15:04Z",
-    "count": 2509,
+    "updated_at": "2026-12-18T04:15:05Z",
+    "count": 2512,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-17T11:00:05Z",
+    "last": "2026-12-18T03:05:00Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31109,6 +31109,49 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HZuDpTJbkAA7Z6k.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2133744066575667558",
+      "date": "2026-12-18T02:00:03Z",
+      "text": "La Nueva Federación llama Ⅳ\n\n«Nuestros objetivos coinciden. Seremos aliados por un tiempo».\n\nWuthering Waves: Embers of the Everbright — Capítulo del año llega en 4 días \nEl 22 de diciembre, las brasas eternas volverán a brillar. https://t.co/Xth6tufLZP",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2133744066575667558",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZvoKiobEAASuFn.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2133759167353524485",
+      "date": "2026-12-18T03:00:03Z",
+      "text": "Wuthering Waves | Demostración de Combate de Resonador | Anna\n\n«Tus deseos se arrodillan ante mí».\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna https://t.co/kaiaOPZXCk",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2133759167353524485",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2133592686687076354/vid/avc1/2340x1080/rGHrAkloJvbct8kk.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2133760414441676890",
+      "date": "2026-12-18T03:05:00Z",
+      "text": "Revelación del perfil | Desfiladero carmesí - Anna\n\nCargando datos\u003e\u003e\u003e\n✦Anna✦\nSeñora de Viejo Edén. Figura gris que camina entre tonos blancos y negros.\n\n▼Consulta el enlace para más información: https://t.co/k1EhVsTHPX\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2133760414441676890",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZvpf-3bEAADNXW.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZvphl6bUAAgDXZ.jpg"
         }
       ]
     }
