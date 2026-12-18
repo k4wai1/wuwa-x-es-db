@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2512 · Último tweet: 2026-12-18T03:05:00Z
+ * Tweets: 2514 · Último tweet: 2026-12-18T10:30:00Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-18T04:15:05Z",
-    "count": 2512,
+    "updated_at": "2026-12-18T16:15:04Z",
+    "count": 2514,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-18T03:05:00Z",
+    "last": "2026-12-18T10:30:00Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31152,6 +31152,36 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HZvphl6bUAAgDXZ.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2133864874560180562",
+      "date": "2026-12-18T10:00:06Z",
+      "text": "Antropoceno de poslamento: Armas - Deseo de pesadilla\n\nEl humo se disipa fácilmente, pero los pantanos del deseo tardan en satisfacerse.\nCon decisión, ella se adentra en el lodazal, más allá del bien y del mal. En nombre de la floración, se apresura hacia su destino: marchitarse.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2133864874560180562",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZzVMrqbgAADMoL.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZzVNy1bgAAfnyv.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2133872402232696944",
+      "date": "2026-12-18T10:30:00Z",
+      "text": "Nueva arma de 5 estrellas «Deseo de pesadilla» llegará próximamente\n\nDesde el lanzamiento de la versión 4.0 - 14/01/2027 09:59 (hora del servidor), las probabilidades de invocar el arma de 5 estrellas «Deseo de pesadilla» estarán temporalmente aumentadas.\n\n¡Wuthering Waves: Embers of the Everbright — Capítulo del año se lanzará el 22 de diciembre!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2133872402232696944",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2133815186540867584/vid/avc1/1080x1920/IBq2vcrYBZlr-F7t.mp4?tag=29"
         }
       ]
     }
