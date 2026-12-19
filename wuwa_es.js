@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2516 · Último tweet: 2026-12-19T03:00:04Z
+ * Tweets: 2519 · Último tweet: 2026-12-19T11:00:04Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-19T04:15:05Z",
-    "count": 2516,
+    "updated_at": "2026-12-19T16:15:04Z",
+    "count": 2519,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-19T03:00:04Z",
+    "last": "2026-12-19T11:00:04Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31208,6 +31208,81 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HZ1TML5bcAAHWM7.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134197051248308382",
+      "date": "2026-12-19T08:00:03Z",
+      "text": "✦Dentro de la Nueva Federación✦\nLa Nueva Federación es una de las civilizaciones más prósperas de Solaris. Cuenta con tecnología avanzada, una economía muy desarrollada y una cultura floreciente.\nSin su guía, los ciudadanos de la Nueva Federación tomaron las riendas de su propio destino y forjaron un próspero país.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134197051248308382",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1TcnnbAAAS9nw.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1Td4XbUAAXM6b.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1Te0bbQAAd-Kb.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1Tf_CboAASqwK.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134234788936741119",
+      "date": "2026-12-19T10:30:00Z",
+      "text": "Retrospectiva | Hackeo de xeno-dominio - Lucy\n\nUna edgerunner de Night City, netrunner de la pandilla. Por arrastrar una pesada carga en su corazón, prefiere mantener las distancias.\nIncluso quienes mejor la conocen poco saben sobre su pasado.\n\n▼Consulta el enlace para más información: https://t.co/aZ0KGr7jWL\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Edgerunners #Lucy",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134234788936741119",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1Tto-bAAAInvw.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1TvA0aoAA4pdN.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1TvyKaMAAHiIH.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1TwpIbEAAS_NN.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134242356962709950",
+      "date": "2026-12-19T11:00:04Z",
+      "text": "Retrospectiva | Arsenal tipo furia - Rebecca\n\nAunque tanto Lucy como ella son edgerunners, sus formas de operar son distintas.\nBala perdida, visceral. Siempre dispuesta a borrar del mapa tus problemas con su escopeta.\n\n▼Consulta el enlace para más información: https://t.co/6EL571a8Qb\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Edgerunners #Rebecca",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134242356962709950",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1ULvObsAEB-vF.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1UN7vakAAd3uE.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1UPLvaAAAL85u.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1UQQCbgAALdUh.jpg"
         }
       ]
     }
