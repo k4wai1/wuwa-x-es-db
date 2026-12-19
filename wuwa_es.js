@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2514 · Último tweet: 2026-12-18T10:30:00Z
+ * Tweets: 2516 · Último tweet: 2026-12-19T03:00:04Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-18T16:15:04Z",
-    "count": 2514,
+    "updated_at": "2026-12-19T04:15:05Z",
+    "count": 2516,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-18T10:30:00Z",
+    "last": "2026-12-19T03:00:04Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31182,6 +31182,32 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2133815186540867584/vid/avc1/1080x1920/IBq2vcrYBZlr-F7t.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2134106443393511815",
+      "date": "2026-12-19T02:00:00Z",
+      "text": "La Nueva Federación llama Ⅲ\n\n«¿Miau?»\n\nWuthering Waves: Embers of the Everbright — Capítulo del año llega en 3 días\nEl 22 de diciembre, las brasas eternas volverán a brillar. https://t.co/jSStTvivdP",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134106443393511815",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1Sq8ubwAAe5ta.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134121558432154017",
+      "date": "2026-12-19T03:00:04Z",
+      "text": "¡Nuevo ciclo de desafío de «Mátrix: Ultimus» en camino!\nTras la actualización de la versión 4.0, Mátrix: Ultimus entrará en su tercer ciclo de desafío: Fin de la pesadilla. Las reglas y recompensas del desafío también se actualizarán. ¡Errantes, venid a descubrir todos los detalles!\n\n▼Consulta el enlace para más información: https://t.co/zW8K5A5FdG\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134121558432154017",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1TML5bcAAHWM7.jpg"
         }
       ]
     }
