@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2519 · Último tweet: 2026-12-19T11:00:04Z
+ * Tweets: 2520 · Último tweet: 2026-12-20T02:00:01Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-19T16:15:04Z",
-    "count": 2519,
+    "updated_at": "2026-12-20T04:15:04Z",
+    "count": 2520,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-19T11:00:04Z",
+    "last": "2026-12-20T02:00:01Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31283,6 +31283,19 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HZ1UQQCbgAALdUh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134468836653244515",
+      "date": "2026-12-20T02:00:01Z",
+      "text": "La Nueva Federación llama Ⅱ\n\n«La noche es larga y tus deseos saben a vino».\n\nWuthering Waves: Embers of the Everbright — Capítulo del año llega en 2 días\nEl 22 de diciembre, las brasas eternas volverán a brillar. https://t.co/4se76wIvmb",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134468836653244515",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1U7V3acAEfE-N.jpg"
         }
       ]
     }
