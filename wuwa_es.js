@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2520 · Último tweet: 2026-12-20T02:00:01Z
+ * Tweets: 2524 · Último tweet: 2026-12-20T12:00:01Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-20T04:15:04Z",
-    "count": 2520,
+    "updated_at": "2026-12-20T16:15:05Z",
+    "count": 2524,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-20T02:00:01Z",
+    "last": "2026-12-20T12:00:01Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -30774,7 +30774,7 @@ var WUWA_ES = {
     {
       "id": "2131372175672103317",
       "date": "2026-12-11T12:55:00Z",
-      "text": "Tráiler oficial de Wuthering Waves : Embers of the Everbright | TIME TO DREAM\n\nCorre hacia el sol. Esto acaba de empezar. \nPerseguimos la verdad, atravesando bellas mentiras.\nLo vi al final del sueño.\nAl final... no estamos solos.\n\n¡Wuthering Waves: Embers of the Everbright — https://t.co/hhC9zcZHmv",
+      "text": "Tráiler oficial de Wuthering Waves : Embers of the Everbright | TIME TO DREAM\n\nCorre hacia el sol. Esto acaba de empezar. \nPerseguimos la verdad, atravesando bellas mentiras.\nLo vi al final del sueño.\nAl final... no estamos solos.\n\n¡Wuthering Waves: Embers of the Everbright — Capítulo del año se lanzará el 22 de diciembre!\n\nEl EP 4.0 «TIME TO DREAM» de Wuthering Waves lo presentan dos músicos invitados por la Asociación de Pioneros, ALI y Lotus Juice, y pronto estará disponible en las plataformas de música.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
       "type": "VIDEO",
       "url": "https://x.com/WW_ES_Official/status/2131372175672103317",
       "media": [
@@ -31296,6 +31296,78 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HZ1U7V3acAEfE-N.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134504128164565365",
+      "date": "2026-12-20T04:20:15Z",
+      "text": "Wuthering Waves | Exposición de Resonator | Anna — FICHA\n\n«Y la codicia es mi aperitivo favorito.\nGracias por su hospitalidad».\n\n🎁Sigue a @WW_ES_Official y retuitea esta publicación. Se elegirán 5 ganadores para una tarjeta regalo digital de $50.\n\n#NewFederation https://t.co/4UmFFz8kjt",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2134504128164565365",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2134488518101749760/vid/avc1/2340x1080/Mp1DN4onrz2XZaGo.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2134559440032633010",
+      "date": "2026-12-20T08:00:03Z",
+      "text": "¡Actualización «Holograma táctico» próximamente!\n\n«Holograma táctico: Carrete sombrío» es un campo de pruebas ideal para poner a prueba tu destreza en combate, donde te esperan enemigos formidables. ¡Prepárate para desafiar a Holograma táctico - Pabellón de los Mil Títeres: Lamentos del abismo en el Holograma táctico de la versión 4.0!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134559440032633010",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1ZL6FbkAAnkN8.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1ZM-1awAAq5nF.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134589636995641693",
+      "date": "2026-12-20T10:00:02Z",
+      "text": "Retrospectiva | Lanzaestelar guía - Aemeath\n\nUna vez Sincronista del Exotitán del Departamento Rabelle, ahora es un fantasma digital que apenas canta entre estrellas.\n\n▼Consulta el enlace para más información: https://t.co/nZv8cbGVXH\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Aemeath",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134589636995641693",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1ZcxgaUAAtrRX.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1ZeDSaoAARykh.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1ZfRfaUAAoK-e.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1ZgCwacAAtvfh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134619828707287223",
+      "date": "2026-12-20T12:00:01Z",
+      "text": "Información de Wuthering Waves | ¡Versión 4.0 «Vuelta a casa al ocaso, entre cicatrices» se lanzará el 22 de diciembre!\n\n▼Consulta el enlace para más información sobre la versión 4.0: https://t.co/B7Q2sECOZP\n\nAquí tienes un calendario de eventos de la versión 4.0. ¡Échale un vistazo para obtener una visión rápida del programa!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134619828707287223",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ6Q6BRakAAzdKC.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ6Q7ffbkAAGifR.jpg"
         }
       ]
     }
