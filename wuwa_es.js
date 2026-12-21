@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2524 · Último tweet: 2026-12-20T12:00:01Z
+ * Tweets: 2533 · Último tweet: 2026-12-21T04:00:00Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-20T16:15:05Z",
-    "count": 2524,
+    "updated_at": "2026-12-21T04:15:12Z",
+    "count": 2533,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-20T12:00:01Z",
+    "last": "2026-12-21T04:00:00Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31368,6 +31368,135 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HZ6Q7ffbkAAGifR.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134831227089592771",
+      "date": "2026-12-21T02:00:02Z",
+      "text": "La Nueva Federación llama Ⅰ\n\n«Quiero entender este país. Descubrir qué falla y arreglarlo».\n\nWuthering Waves: Embers of the Everbright — Capítulo del año llega en 1 día\nEl 22 de diciembre, las brasas eternas volverán a brillar. https://t.co/8RocT4NsY0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134831227089592771",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1Z1fLbIAE5Zi9.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134846334368641300",
+      "date": "2026-12-21T03:00:04Z",
+      "text": "«Noche bañada en carmín» Invocación de Resonadores destacada\n\nDurante el evento, las probabilidades de invocar al personaje de 5 estrellas «Anna» y a los personajes de 4 estrellas «Chixia», «Mortefi» y «Lumi» estarán temporalmente aumentadas.\n\n✦Duración del evento✦\nDesde el lanzamiento de la versión 4.0 - 14/01/2027 09:59 (hora del servidor)\n\n✦Requisitos de participación✦\n· Alcanza el nivel de Unión 5.\n· O completa el combate simulado en la misión principal «Primera resonancia».\n· O a través de la función «Avance rápido en misión principal», sigue las indicaciones para llegar al nodo correspondiente de la misión principal.\n\n✦Reglas de invocación✦\n- «Noche bañada en carmín» es un evento del tipo «Invocación de Resonadores destacada». Los Errantes pueden usar «Marea radiante» para invocar, con la garantía de obtener contenido de 4 estrellas o superior (incluye personajes y armas) cada 10 invocaciones. \n- Todos los eventos de [Invocación de Resonadores destacada] comparten el sistema de garantía de 5 estrellas. El conteo de garantía para obtener un personaje de 5 estrellas se acumula entre cualquier evento de [Invocación de Resonadores destacada], y se reinicia al obtener un personaje de 5 estrellas.\n- «Anna» solo se podrá obtener a través de este evento. Una vez que el evento finalice, ya no se podrá obtener.\n- La Banda de ondas de «Anna» estará disponible en la [Tienda - Coral postbrillante] durante el evento, con un límite de compra de 2 veces. Se retirará de la tienda una vez finalizado el evento.\n- Todos los personajes destacados de la Invocación de Resonadores destacada tendrán una prueba de Ases ascendentes disponible durante el evento. Completa los desafíos con el equipo de personajes de prueba para obtener recompensas.\n\n※ Para más detalles, consulta la pantalla Invocar dentro del juego.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134846334368641300",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1aCELagAAZjwY.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134847577908728030",
+      "date": "2026-12-21T03:05:00Z",
+      "text": "«Deseo de pesadilla» Invocación de armas destacada\n\nDurante el evento, ¡aumentan las prob. de invocar el arma de 5 estrellas «Deseo de pesadilla», y las armas de 4 estrellas «Disonancia», «Comando de convicción» y «Guardián de Jinzhou»!\n\n✦Duración del evento✦\nDesde el lanzamiento de la versión 4.0 - 14/01/2027 09:59 (hora del servidor)\n\n✦Requisitos de participación✦\n· Alcanza el nivel de Unión 5.\n· O completa el combate simulado en la misión principal «Primera resonancia».\n· O a través de la función «Avance rápido en misión principal», sigue las indicaciones para llegar al nodo correspondiente de la misión principal.\n\n✦Reglas de invocación✦\n- «Pulsación absoluta» es un evento del tipo «Invocación de armas destacada».\n- Utiliza «Marea de forja» para invocar. Tienes garantizado al menos un personaje o arma de 4 estrellas o superior cada 10 intentos.\n- El recuento de garantía se comparte entre todos los eventos «Invocación de armas destacada». El recuento de garantía se transfiere a cualquier evento «Invocación de armas destacada» hasta que se obtenga un arma de 5 estrellas.\n- Se garantiza que el arma de 5 estrellas que invoques será «Deseo de pesadilla».\n- El arma destacada «Deseo de pesadilla» solo se puede obtener durante este evento. No habrá forma de adquirirla después de que termine.\n\n※ Para más detalles, consulta la pantalla Invocar dentro del juego.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134847577908728030",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1aYRWbYAAWeDU.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134850095304577534",
+      "date": "2026-12-21T03:15:00Z",
+      "text": "[Versión 4.0 Invocación de Resonadores/armas destacada - Fase Ⅰ]\n\nLas Invocaciones de Resonadores destacadas [Noche bañada en carmín], [Despegue primaveral] y [Por muy distante que parezca la luz estelar], junto con las Invocaciones de armas destacadas [Deseo de pesadilla], [Estrella polar imperecedera] y [Calibrador estelar], estarán disponibles pronto.\n✦Duración del evento: Desde el lanzamiento de la versión 4.0 - 14/01/2027 09:59 (hora del servidor)\n✦Para más información, visita: https://t.co/oTL4fcEC2M\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134850095304577534",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1a49CasAAYs1Q.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1a7CAacAA2k6m.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1a_0xbIAElITo.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1bCYwacAAyvuA.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134851351876186469",
+      "date": "2026-12-21T03:20:00Z",
+      "text": "«Soñando con la luna» Invocación de Resonadores de colaboración\n\nDurante el evento, las probabilidades de invocar al personaje de 5 estrellas «Lucy» y a los personajes de 4 estrellas «Chixia», «Mortefi» y «Lumi» estarán temporalmente aumentadas.\n\n✦Duración del evento✦\nDesde el lanzamiento de la versión 4.0 - 01/02/2027 11:59 (hora del servidor)\n\n✦Requisitos de participación✦\n- Alcanza el nivel de Unión 5.\n- O completa el combate simulado en la misión principal «Primera resonancia».\n- O a través de la función «Acceso rápido a la misión principal», sigue las indicaciones para llegar al nodo correspondiente de la misión principal.\n\n✦Reglas de invocación✦\n- «Soñando con la luna» es un evento de «Invocación de Resonadores de colaboración» de la campaña de colaboración «En el límite de los sueños». Los Errantes pueden usar el objeto temporal «Marea de atrapasueños» para invocar. En un máximo de 10 invocaciones, se garantiza al menos 1 objeto de 4 estrellas o superior (incluidos personajes y armas).\n- Los eventos de «Invocación de Resonadores de colaboración» comparten el mecanismo de garantía de 5 estrellas si pertenecen a la misma campaña de colaboración. El contador de garantía se comparte únicamente entre los banners de evento de «Invocación de Resonadores de colaboración» dentro de la misma campaña de colaboración. El contador se reinicia al obtener un personaje de 5 estrellas.\n- Al obtener personajes o armas de 4 o 5 estrellas mediante la «Invocación de Resonadores de colaboración» o la «Invocación de armas de colaboración» de la misma campaña, no se recibirá Coral postbrillante, sino el objeto de canje temporal «Coral ilusorio». Las normas de obtención difieren en ciertos aspectos de las de los eventos de invocación habituales; consulta los «Detalles de invocación» en la pantalla de invocación del juego para más información.\n- Durante el evento, el personaje destacado «Lucy» solo puede obtenerse en la Invocación de Resonadores de colaboración «Soñando con la luna». Una vez finalizado el evento, no habrá forma de conseguirla. Además, la «Banda de ondas» del personaje destacado «Lucy» no estará disponible en la tienda de Canje de objetos; puede obtenerse abriendo el objeto «En el límite de los sueños: Banda de ondas».\n- Durante el evento, al invocar en la «Invocación de Resonadores de colaboración» o en la «Invocación de armas de colaboración» de la campaña «En el límite de los sueños» y acumular un número determinado de invocaciones, podrás obtener las recompensas correspondientes en el evento de colaboración «Afinación de los dulces sueños». Consulta el anuncio del evento «Afinación de los dulces sueños» para más detalles.\n※ El progreso de canje en la tienda de Coral ilusorio de la versión 3.4 se conservará en la versión 4.0.\n※ Este será el último evento de invocación de colaboración de Lucy.\n※ Una vez finalizado este regreso de la colaboración, los objetos (Marea de atrapasueños, Marea de forjatiniebla y Coral ilusorio) se convertirán en Monedas Caparazón a una tasa de conversión de 1:10000. Ten en cuenta la fecha de finalización y úsalos a tiempo.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Edgerunners #Lucy",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134851351876186469",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1bXBRa4AAIUtr.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134852609899168201",
+      "date": "2026-12-21T03:25:00Z",
+      "text": "«Gatillo espectral» Invocación de armas de colaboración\n\nDurante el evento, las probabilidades de invocar el arma de 5 estrellas «Gatillo espectral» y las armas de 4 estrellas «Disonancia», «Comando de convicción» y «Guardián de Jinzhou» estarán temporalmente aumentadas.\n\n✦Duración del evento✦\nDesde el lanzamiento de la versión 4.0 - 01/02/2027 11:59 (hora del servidor)\n\n✦Requisitos de participación✦\n- Alcanza el nivel de Unión 5.\n- O completa el combate simulado en la misión principal «Primera resonancia».\n- O a través de la función «Acceso rápido a la misión principal», sigue las indicaciones para llegar al nodo correspondiente de la misión principal.\n\n✦Reglas de invocación✦\n- «Pulsación absoluta: Gatillo espectral» es un evento de «Invocación de armas de colaboración» de la campaña de colaboración «En el límite de los sueños». Los Errantes pueden usar el objeto temporal «Marea de forjatiniebla» para invocar. En un máximo de 10 invocaciones, se garantiza al menos 1 objeto de 4 estrellas o superior (incluidos personajes y armas).\n- Los eventos de «Invocación de armas de colaboración» comparten el mecanismo de garantía de 5 estrellas si pertenecen a la misma campaña de colaboración. El contador de garantía se comparte únicamente entre los banners de evento de «Invocación de armas de colaboración» dentro de la misma campaña de colaboración. El contador se reinicia al obtener un arma de 5 estrellas.\n- Al obtener personajes o armas de 4 o 5 estrellas mediante la «Invocación de Resonadores de colaboración» o la «Invocación de armas de colaboración» de la misma campaña, no se recibirá «Coral postbrillante», sino el objeto de canje temporal «Coral ilusorio». Las normas de obtención difieren en ciertos aspectos de las de los eventos de invocación habituales; consulta los «Detalles de invocación» en la pantalla de invocación del juego para más información.\n- Se garantiza que el arma de 5 estrellas que invoques será «Gatillo espectral».\n- El arma destacada «Gatillo espectral» solo se puede obtener durante este evento. No habrá forma de adquirirla después de que termine.\n- Durante el evento, al invocar en la «Invocación de Resonadores de colaboración» o en la «Invocación de armas de colaboración» de la campaña «En el límite de los sueños» y acumular un número determinado de invocaciones, podrás obtener las recompensas correspondientes en el evento de colaboración «Afinación de los dulces sueños». Consulta el anuncio del evento «Afinación de los dulces sueños» para más detalles.\n※ El progreso de canje en la tienda de Coral ilusorio de la versión 3.4 se conservará en la versión 4.0.\n※ Este será el último evento de invocación de colaboración de Gatillo espectral.\n※ Una vez finalizado este regreso de la colaboración, los objetos (Marea de atrapasueños, Marea de forjatiniebla y Coral ilusorio) se convertirán en Monedas Caparazón a una tasa de conversión de 1:10000. Ten en cuenta la fecha de finalización y úsalos a tiempo.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Edgerunners",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134852609899168201",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1bqkEb0AAppfH.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134853868051918874",
+      "date": "2026-12-21T03:30:00Z",
+      "text": "«Cenizas de la ira reavivadas» Invocación de Resonadores de colaboración\n\nDurante el evento, las probabilidades de invocar al personaje de 5 estrellas «Rebecca» y a los personajes de 4 estrellas «Chixia», «Mortefi» y «Lumi» estarán temporalmente aumentadas.\n\n✦Duración del evento✦\nDesde el lanzamiento de la versión 4.0 - 01/02/2027 11:59 (hora del servidor)\n\n✦Requisitos de participación✦\n- Alcanza el nivel de Unión 5.\n- O completa el combate simulado en la misión principal «Primera resonancia».\n- O a través de la función «Acceso rápido a la misión principal», sigue las indicaciones para llegar al nodo correspondiente de la misión principal.\n\n✦Reglas de invocación✦\n- «Cenizas de la ira reavivadas» es un evento de «Invocación de Resonadores de colaboración» de la campaña de colaboración «En el límite de los sueños». Los Errantes pueden usar el objeto temporal «Marea de atrapasueños» para invocar. En un máximo de 10 invocaciones, se garantiza al menos 1 objeto de 4 estrellas o superior (incluidos personajes y armas).\n- Los eventos de «Invocación de Resonadores de colaboración» comparten el mecanismo de garantía de 5 estrellas si pertenecen a la misma campaña de colaboración. El contador de garantía se comparte únicamente entre los banners de evento de «Invocación de Resonadores de colaboración» dentro de la misma campaña de colaboración. El contador se reinicia al obtener un personaje de 5 estrellas.\n- Al obtener personajes o armas de 4 o 5 estrellas mediante la «Invocación de Resonadores de colaboración» o la «Invocación de armas de colaboración» de la misma campaña, no se recibirá Coral postbrillante, sino el objeto de canje temporal «Coral ilusorio». Las normas de obtención difieren en ciertos aspectos de las de los eventos de invocación habituales; consulta los «Detalles de invocación» en la pantalla de invocación del juego para más información.\n- Durante el evento, el personaje destacado «Rebecca» solo puede obtenerse en la Invocación de Resonadores de colaboración «Cenizas de la ira reavivadas». Una vez finalizado el evento, no habrá forma de conseguirla. Además, la «Banda de ondas» del personaje destacado «Rebecca» no estará disponible en la tienda de Canje de objetos; puede obtenerse abriendo el objeto «En el límite de los sueños: Banda de ondas».\n- Durante el evento, al invocar en la «Invocación de Resonadores de colaboración» o en la «Invocación de armas de colaboración» de la campaña «En el límite de los sueños» y acumular un número determinado de invocaciones, podrás obtener las recompensas correspondientes en el evento de colaboración «Afinación de los dulces sueños». Consulta el anuncio del evento «Afinación de los dulces sueños» para más detalles.\n※ El progreso de canje en la tienda de Coral ilusorio de la versión 3.4 se conservará en la versión 4.0.\n※ Este será el último evento de invocación de colaboración de Rebecca.\n※ Una vez finalizado este regreso de la colaboración, los objetos (Marea de atrapasueños, Marea de forjatiniebla y Coral ilusorio) se convertirán en Monedas Caparazón a una tasa de conversión de 1:10000. Ten en cuenta la fecha de finalización y úsalos a tiempo.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Edgerunners #Rebecca",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134853868051918874",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1b5M2bgAcB_nO.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134855126439588207",
+      "date": "2026-12-21T03:35:00Z",
+      "text": "«Trituracráneos» Invocación de armas de colaboración\n\nDurante el evento, las probabilidades de invocar el arma de 5 estrellas «Trituracráneos» y las armas de 4 estrellas «Disonancia», «Comando de convicción» y «Guardián de Jinzhou» estarán temporalmente aumentadas.\n\n✦Duración del evento✦\nDesde el lanzamiento de la versión 4.0 - 01/02/2027 11:59 (hora del servidor)\n\n✦Requisitos de participación✦\n- Alcanza el nivel de Unión 5.\n- O completa el combate simulado en la misión principal «Primera resonancia».\n- O a través de la función «Acceso rápido a la misión principal», sigue las indicaciones para llegar al nodo correspondiente de la misión principal.\n\n✦Reglas de invocación✦\n- «Pulsación absoluta: Trituracráneos» es un evento de «Invocación de armas de colaboración» de la campaña de colaboración «En el límite de los sueños». Los Errantes pueden usar el objeto temporal «Marea de forjatiniebla» para invocar. En un máximo de 10 invocaciones, se garantiza al menos 1 objeto de 4 estrellas o superior (incluidos personajes y armas).\n- Los eventos de «Invocación de armas de colaboración» comparten el mecanismo de garantía de 5 estrellas si pertenecen a la misma campaña de colaboración. El contador de garantía se comparte únicamente entre los banners de evento de «Invocación de armas de colaboración» dentro de la misma campaña de colaboración. El contador se reinicia al obtener un arma de 5 estrellas.\n- Al obtener personajes o armas de 4 o 5 estrellas mediante la «Invocación de Resonadores de colaboración» o la «Invocación de armas de colaboración» de la misma campaña, no se recibirá «Coral postbrillante», sino el objeto de canje temporal «Coral ilusorio». Las normas de obtención difieren en ciertos aspectos de las de los eventos de invocación habituales; consulta los «Detalles de invocación» en la pantalla de invocación del juego para más información.\n- Se garantiza que el arma de 5 estrellas que invoques será «Trituracráneos».\n- El arma destacada «Trituracráneos» solo se puede obtener durante este evento. No habrá forma de adquirirla después de que termine.\n- Durante el evento, al invocar en la «Invocación de Resonadores de colaboración» o en la «Invocación de armas de colaboración» de la campaña «En el límite de los sueños» y acumular un número determinado de invocaciones, podrás obtener las recompensas correspondientes en el evento de colaboración «Afinación de los dulces sueños». Consulta el anuncio del evento «Afinación de los dulces sueños» para más detalles.\n※ El progreso de canje en la tienda de Coral ilusorio de la versión 3.4 se conservará en la versión 4.0.\n※ Este será el último evento de invocación de colaboración de Trituracráneos.\n※ Una vez finalizado este regreso de la colaboración, los objetos (Marea de atrapasueños, Marea de forjatiniebla y Coral ilusorio) se convertirán en Monedas Caparazón a una tasa de conversión de 1:10000. Ten en cuenta la fecha de finalización y úsalos a tiempo.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Edgerunners",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134855126439588207",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HZ1cL9SbgAM2wzU.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134861417811464447",
+      "date": "2026-12-21T04:00:00Z",
+      "text": "Wuthering Waves EP | Anna – «APPETITE»\n\nEs absurdo esconderlo. MI APETITO es innegable.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna https://t.co/QNZMt1QpNc",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2134861417811464447",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2134847698473992193/vid/avc1/2340x1080/maF9pdZYaX6NBxLE.mp4?tag=29"
         }
       ]
     }
