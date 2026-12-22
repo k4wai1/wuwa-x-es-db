@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2542 · Último tweet: 2026-12-22T04:00:01Z
+ * Tweets: 2545 · Último tweet: 2026-12-22T07:00:00Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-22T04:16:13Z",
-    "count": 2542,
+    "updated_at": "2026-12-22T16:15:07Z",
+    "count": 2545,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-22T04:00:01Z",
+    "last": "2026-12-22T07:00:00Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31626,6 +31626,47 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2135049020116811776/vid/avc1/1920x1080/gddhoHsW5w14k68n.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2135254005161029757",
+      "date": "2026-12-22T06:00:00Z",
+      "text": "Hola, Errantes:\n\n¡Hay dos nuevas misiones de Discord disponibles! Completadlas en Discord para obtener Orbs:\n\nMisión de Embers of the Everbright: https://t.co/SPBpMR7ge2\nJugad a Wuthering Waves durante 15 minutos para conseguir la recompensa. Iniciad sesión en la aplicación de escritorio de Discord para seguir vuestro progreso.\n\nMisión de tráiler de Wuthering Waves: https://t.co/lhuoDj5wpT\nVed el tráiler de Wuthering Waves en la aplicación de escritorio de Discord o en el cliente web para conseguir la recompensa.\n\nDuración del evento: 22/12/2026 - 01/01/2027 (UTC+1)\n\nPara consultar los requisitos e instrucciones de ambas misiones, pasad el ratón sobre la barra de la misión de Discord para ampliarla o id al menú de Misiones de Discord (Descubrir \u003e Misiones).\n\n#WutheringWaves #WutheringWavesES",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2135254005161029757",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaHgFUuawAAArTW.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2135261553859449174",
+      "date": "2026-12-22T06:30:00Z",
+      "text": "¡Wuthering Waves ya está en su versión 4.0!\nInicia sesión para reclamar Marea radiante ×10 y Solvente de Cristal ×10.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "TEXTO",
+      "url": "https://x.com/WW_ES_Official/status/2135261553859449174"
+    },
+    {
+      "id": "2135269105741516984",
+      "date": "2026-12-22T07:00:00Z",
+      "text": "Queridos Errantes, \n¡El evento de creación de fans de Wuthering Waves «Vuelta a casa al ocaso, entre cicatrices» ya está en vivo!\n\nPublica tu trabajo con los hashtags #WutheringWaves y #WuWaFanart en X (Twitter)/Instagram/Facebook y completa el formulario para tener la oportunidad de ganar un iPhone 18 Pro de 512G, Astritas y más. \n¡Crea tus obras de imaginación infinita para presentar el mundo de Wuthering Waves! \n▼Procede a enviar: \nhttps://t.co/0HQFvodSVq\n\n▼Consulta el enlace para más información: https://t.co/MewYGG3Ctp\n\n#WutheringWaves #WutheringWavesES #WuWaFanart",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2135269105741516984",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaH8BqIbIAAGQJT.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaH8Ck0aoAAxAHi.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaH8DngbsAAKAHS.jpg"
         }
       ]
     }
