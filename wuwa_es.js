@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2533 · Último tweet: 2026-12-21T04:00:00Z
+ * Tweets: 2542 · Último tweet: 2026-12-22T04:00:01Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-21T04:15:12Z",
-    "count": 2533,
+    "updated_at": "2026-12-22T04:16:13Z",
+    "count": 2542,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-21T04:00:00Z",
+    "last": "2026-12-22T04:00:01Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31497,6 +31497,135 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2134847698473992193/vid/avc1/2340x1080/maF9pdZYaX6NBxLE.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2134921832210051559",
+      "date": "2026-12-21T08:00:04Z",
+      "text": "Vista previa del evento | Evento casual «Duelo cúbico: Jugada del destino», ¡disponible pronto!\n\n✦Duración del evento✦\nTras la actualización de la versión 4.0 - 01/02/2027 11:59 (hora del servidor)\n\n✦Recompensas del evento✦\nAstrita x1200, Librea personalizada: Alba (Módulo de librea del Exotraje), Fantasma: Pecioscualo (Apariencia Fantasma), El destino en tus manos (Título de evento), Modificador, Afinador premium, Tubo Sellado premium, Poción de Resonancia premium, Núcleo de energía premium, Moneda Caparazón y otros materiales de mejora.\n\n▼Consulta el enlace para más información: https://t.co/cDqUmTomZA\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134921832210051559",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaC1odsaoAATOi8.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134952028971659323",
+      "date": "2026-12-21T10:00:03Z",
+      "text": "Retrospectiva | Mapeo astral - Mornye\n\nMornye, ingeniera del Instituto de Investigación de la Unión Intergaláctica y profesora en el Departamento de Ingeniería del Exotitán en la Academia Fuegostelar.\nCada paso dado con sus piernas protésicas la acerca más a las estrellas que sueña con alcanzar.\n\n▼Consulta el enlace para más información: https://t.co/3ykyCrk29m\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Mornye",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134952028971659323",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaC99MRa8AA6aCF.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaC99tAboAAfIyO.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaC9-J3bwAAb69J.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaC9-q1awAAiAwp.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134967119112712687",
+      "date": "2026-12-21T11:00:01Z",
+      "text": "Nueva Federación, primeras impresiones | Anna\n\n¿Quieres una foto de portada? Este ángulo es bueno.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0  #Anna https://t.co/EYbWb75c1P",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2134967119112712687",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2134916021266046976/vid/avc1/1080x1920/G8GsU_aJ4GyAf-TS.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2134974663084421599",
+      "date": "2026-12-21T11:30:00Z",
+      "text": "¡Presencia el mañana de la Nueva Federación!\nInicia sesión en el juego para recibir las recompensas por correo dentro del juego una vez que se lance la versión 4.0.\n\n✦Recompensas del evento✦\nMarea radiante ×10, Solvente de Cristal ×10.\n\n✦Requisito✦\nAlcanza el nivel de Unión 2 y desbloquea la función de Correo. El correo de recompensas estará disponible hasta el próximo mantenimiento de actualización de la versión.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134974663084421599",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaC--GWbwAESA8L.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2134982243676197372",
+      "date": "2026-12-21T12:00:07Z",
+      "text": "Revelación de ganadores del Evento de Creación de Aficionados de Wuthering Waves\n\nEl Evento de Creación de Aficionados de Wuthering Waves «Lirios en un sueño marchito» ha concluido, y queremos expresar nuestro más sincero agradecimiento a todos los participantes por su dedicación y creatividad en nuestro evento de arte de aficionados. \n¡Vamos a ver las obras ganadoras y sus autores! \n▼Consulta el enlace para más información: https://t.co/GDf9eVELi3\n\n#WutheringWaves #WutheringWavesES #WuWaFanart",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2134982243676197372",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaDxU8DaAAAfRfR.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2135193609255461072",
+      "date": "2026-12-22T02:00:01Z",
+      "text": "Detalles de la vers. 4.0: Vuelta a casa al ocaso, entre cicatrices\n\nQuerido/a Errante:\n\nGracias por tu apoyo constante. La versión 4.0 «Vuelta a casa al ocaso, entre cicatrices» estará disponible pronto.\n\nHora de mantenimiento y compensación\n✦Duración del mantenimiento: 22/12/2026 04:00 - 22/12/2026 11:00 (UTC+8)\n✦Compensación por mantenimiento: Astrita x300, Solvente de Cristal x2\n✦Condiciones de la compensación: Crea un personaje y desbloquea la función [Correo] antes de las 04:00 (UTC+8) del 22/12/2026. La hora de recepción será antes del mantenimiento y actualización de la versión siguiente.\n※ En caso de que se prolongue el mantenimiento, el equipo de desarrollo publicará un nuevo aviso y ajustará la compensación en consecuencia.\n\n✦Compensación por solución de problemas: Astrita x300\n✦Condiciones de la compensación: Crea un personaje y desbloquea la función [Correo] antes de las 04:00 (UTC+8) del 22/12/2026. La hora de recepción será antes del mantenimiento y actualización de la versión siguiente.\n\n[Correo especial] ¡Presencia el mañana de la Nueva Federación!\nInicia sesión en el juego tras el lanzamiento de la versión 4.0 y reclama las siguientes recompensas a través del correo del juego.\n✦Recompensas: Marea radiante x10, Solvente de Cristal x10\n✦Requisitos: Alcanzar el nivel de Unión 2 y desbloquear la función [Correo]. La hora de recepción será antes del mantenimiento y actualización de la versión siguiente.\n\n▼Consulta el enlace para más información: https://t.co/6arNHod0Qa\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2135193609255461072",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaE2PnjbIAA0HX1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2135208714319880354",
+      "date": "2026-12-22T03:00:02Z",
+      "text": "«Déjame a mí a quienes infringen las reglas».\n\n¡Wuthering Waves: Embers of the Everbright — Capítulo del año ya está disponible!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 https://t.co/R9Ch9ROa96",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2135208714319880354",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2135048185102151680/vid/avc1/1080x1920/DtuknXYYTgAFA4Ma.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2135209965484695756",
+      "date": "2026-12-22T03:05:00Z",
+      "text": "Querido/a Errante:\n\n¡El evento V4.0 Wuthering Waves Twitch Drops empieza hoy!\nVe las transmisiones en vivo de Wuthering Waves en Twitch para obtener recompensas, incluidas Astritas. Recuerda que solo las recibirás si tu cuenta de Twitch está vinculada a tu cuenta de Wuthering Waves.\n►Horario del evento: 22/12/2026 04:00 - 22/01/2027 03:59 (UTC+1)\n►Vinculación de cuenta: https://t.co/MoTum3xzjI\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2135209965484695756",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaE3iz1bsAE6reu.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2135223810588909617",
+      "date": "2026-12-22T04:00:01Z",
+      "text": "Cinemática de apertura de la versión 4.0 de Wuthering Waves | Lamento de herrumbre ósea\n\nMás allá del viento y la arena, comienza una nueva aventura.\n\n¡Wuthering Waves: Embers of the Everbright — Capítulo del año ya está disponible!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2135223810588909617",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2135049020116811776/vid/avc1/1920x1080/gddhoHsW5w14k68n.mp4?tag=29"
         }
       ]
     }
