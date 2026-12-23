@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2545 · Último tweet: 2026-12-22T07:00:00Z
+ * Tweets: 2547 · Último tweet: 2026-12-23T04:00:00Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-22T16:15:07Z",
-    "count": 2545,
+    "updated_at": "2026-12-23T04:15:05Z",
+    "count": 2547,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-22T07:00:00Z",
+    "last": "2026-12-23T04:00:00Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31667,6 +31667,32 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HaH8DngbsAAKAHS.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2135571096602915165",
+      "date": "2026-12-23T03:00:01Z",
+      "text": "¡El evento web «Regreso a Solaris» ya está disponible! ¡Hasta 530 Astritas te esperan!\n\nInvita a tus compañeros a volver y completar tareas juntos para conseguir recompensas como Astritas y Monedas Caparazón. Los Errantes que regresen y completen la vinculación recibirán aún más recompensas.\n\n▼Consulta el enlace para más información: https://t.co/30v3ZDhdJ2\n\n✦Duración del evento✦\nDesde el lanzamiento de la versión 4.0 - 01/02/2027 23:59 (UTC +8)\n\n✦Requisitos de participación✦\nNivel de Unión ≥ 8\n\n✦Detalles del evento✦\n- Durante el evento, comparte tu código de invitación personal con los Errantes que regresan en el mismo servidor (máximo de 3 invitaciones aceptadas). Por cada Errante que acepte tu invitación y regrese, junto con las tareas completadas, obtendrás Monedas de la suerte, canjeables por Astritas y Monedas Caparazón (máximo: Astrita x480 y Moneda Caparazón x300,000).\n- Si eres un Errante regresado, introduce el código de invitación compartido por otro Errante para completar la vinculación y recibir directamente estas recompensas: Astrita ×50, Caja de materiales avanzada Ⅳ ×5 y Moneda Caparazón ×50,000. Recuerda que la vinculación no se puede modificar.\n\n✦¿Quién califica como Errante que regresa?✦\n- Nivel de Unión ≥ 8;\n- No ha iniciado sesión en el juego durante 14 días consecutivos o más antes del inicio del evento o antes del 09/12/2026 a las 03:59 (UTC +8);\n- El estado de Errante regresado estará vigente desde el inicio del evento hasta su finalización.\n\n※ Validez del correo del juego: 30 días tras canjear las recompensas.\n※ Puede haber un breve retraso en la actualización del estado de las tareas y la entrega de recompensas para los Errantes regresados. Te recomendamos actualizar la página web o reiniciar el juego después de 2 minutos para verificar.\n※ Los Errantes regresados solo pueden vincularse de forma unidireccional con otros Errantes regresados. Las vinculaciones recíprocas no son válidas.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2135571096602915165",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaKTap7bkAA2q72.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2135586195455476135",
+      "date": "2026-12-23T04:00:00Z",
+      "text": "Momentos del personaje | Anna\n\nSabe a rosas. ¿Te gustaría probarlo?\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0  #Anna https://t.co/qFeDAoOieS",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2135586195455476135",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2135561393328074752/vid/avc1/1080x1920/t4--dH7K_AtSMXZ3.mp4?tag=29"
         }
       ]
     }
