@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2547 · Último tweet: 2026-12-23T04:00:00Z
+ * Tweets: 2550 · Último tweet: 2026-12-23T10:00:01Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-23T04:15:05Z",
-    "count": 2547,
+    "updated_at": "2026-12-24T02:41:05Z",
+    "count": 2550,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-23T04:00:00Z",
+    "last": "2026-12-23T10:00:01Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31693,6 +31693,61 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2135561393328074752/vid/avc1/1080x1920/t4--dH7K_AtSMXZ3.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2135593744447709692",
+      "date": "2026-12-23T04:30:00Z",
+      "text": "Querido/a Errante:\n¡El evento de inicio de sesión en Discord de Wuthering Waves V4.0 está activo hoy!\n\n►Discord: https://t.co/f4qipQWJGY\nÚnete a nuestro servidor oficial de Discord y vincula tu cuenta de Discord para ganar Astrita participando en el evento de inicio de sesión.\n¡Consulta el enlace a continuación para unirte al servidor oficial de Discord de Wuthering Waves, y recuerda iniciar sesión diariamente para obtener emocionantes recompensas!\n\nDuración del evento: 23/12/2026 - 05/01/2027 (UTC+8)\nReglas del evento: Visita el servidor de Discord del evento para obtener información detallada.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2135593744447709692",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaMKqMCa8AAK5c4.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2135661713328590966",
+      "date": "2026-12-23T09:00:05Z",
+      "text": "Wuthering Waves EP - Anna «APPETITE» ya está disponible en Spotify, Apple Music y otras plataformas. ¡Disfruta de este cautivador viaje de sonidos resonantes!\n\nEl Fondo de pantalla del EP Anna ya está disponible— ¡Dale un toque de serenidad a tu pantalla!\n\n►Spotify: https://t.co/NDe1yl7p3W\n►Apple Music: https://t.co/bpZtQcCcYx\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2135661713328590966",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaMckZGbEAAtqRV.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaMddgbaIAE_m7W.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2135676794602918146",
+      "date": "2026-12-23T10:00:01Z",
+      "text": "Antropoceno de poslamento: Amenazas — Ceto\n\nUna Disonancia Tácita de gran tamaño que parece un Glaucoros, pero que en realidad es una amalgama de Criaturas Remanentes.\n\n▼Consulta el enlace para más información: https://t.co/TLEZLSWzBh\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2135676794602918146",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaNASAIbcAAjvlf.jpg"
+        },
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/tweet_video/HaNASCGa8AAa_q3.mp4"
+        },
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/tweet_video/HaNASkpbAAALqLH.mp4"
+        },
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/tweet_video/HaNATXga8AAw8hv.mp4"
         }
       ]
     }
