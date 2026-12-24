@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2550 · Último tweet: 2026-12-23T10:00:01Z
+ * Tweets: 2555 · Último tweet: 2026-12-24T11:30:02Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-24T02:41:05Z",
-    "count": 2550,
+    "updated_at": "2026-12-24T16:15:06Z",
+    "count": 2555,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-23T10:00:01Z",
+    "last": "2026-12-24T11:30:02Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31748,6 +31748,111 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/tweet_video/HaNATXga8AAw8hv.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2135948586731045016",
+      "date": "2026-12-24T04:00:01Z",
+      "text": "PARA ANNA: Una carta de la Guerra de los Resonadores\n\n¿Recuerdas el día de nuestra graduación de la Alianza de Médicos? Nos prometimos que aguantaríamos juntas hasta el final, que sobreviviríamos a esta batalla para poder salvar más vidas.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2135948586731045016",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaPcI59bIAAmtk4.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaPcJiqbEAAU5lH.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2136024091627008358",
+      "date": "2026-12-24T09:00:03Z",
+      "text": "Antropoceno de poslamento: Amenazas — Pólemos\n\nUn conjunto de frecuencias remanentes de aquellos que perecieron en la Guerra de los Resonadores, manifestado en una forma compuesta por armamento.\n\n▼Consulta el enlace para más información: https://t.co/4sQDb7np08\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2136024091627008358",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaRYEUUbQAAahIF.jpg"
+        },
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/tweet_video/HaRYEUcasAAlXOD.mp4"
+        },
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/tweet_video/HaRYE4IbgAAA43C.mp4"
+        },
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/tweet_video/HaRYFhLacAApxpS.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2136039195668062356",
+      "date": "2026-12-24T10:00:04Z",
+      "text": "Wuthering Waves Capítulo Nueva Federación OST Vol.1 «Rustbound Trail, Westbound» ya está disponible en Spotify, Apple Music y otras plataformas. ¡Disfruta de este cautivador viaje de sonidos resonantes!\n\n►Spotify: https://t.co/A42MC5AQ2U\n►Apple Music: https://t.co/aDl9kAaZOM\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2136039195668062356",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaScIfIbUAAyPbc.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaScgU3aIAAjBJe.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaSchCEbYAAFQDt.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaSchisbsAE2_QX.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaSciBSbgAI425n.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaScifwa4AAINLu.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaSci_Ga0AApwWt.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2136054299423617305",
+      "date": "2026-12-24T11:00:05Z",
+      "text": "¡Acurrúcate y mantén a raya el frío del invierno! Elige una canción alegre y disfruta a tu gusto de esta noche invernal tan especial.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 https://t.co/dTAmW2PtKi",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2136054299423617305",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaSc5rYbQAAZzyn.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2136061835245748393",
+      "date": "2026-12-24T11:30:02Z",
+      "text": "¿Todo listo para ponernos en marcha?\n\n«¿Qué te parece? Las vistas por el camino no están nada mal, ¿eh?\n— ¡No vomites en mi coche, gatita!»\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 https://t.co/bA3krR33L4",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2136061835245748393",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2136038875399356416/vid/avc1/1920x1080/kjOgJ9ewiruAcJrC.mp4?tag=29"
         }
       ]
     }
