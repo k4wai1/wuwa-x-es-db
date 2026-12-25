@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2557 · Último tweet: 2026-12-25T04:00:00Z
+ * Tweets: 2559 · Último tweet: 2026-12-25T11:00:08Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-25T04:15:04Z",
-    "count": 2557,
+    "updated_at": "2026-12-25T16:15:05Z",
+    "count": 2559,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-25T04:00:00Z",
+    "last": "2026-12-25T11:00:08Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31877,6 +31877,32 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HaWbP25aIAAy84N.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2136416668578423098",
+      "date": "2026-12-25T11:00:01Z",
+      "text": "¡Evento de Creación de Contenido de Wuthering Waves V4.0 ya disponible!\n\n¡Comparte tus experiencias y aventuras en la nueva versión mediante vídeos largos, vídeos cortos o directos! ¡Envía tu obra y tendrás la oportunidad de ganar hasta 2600 $ en premios en efectivo, además de recompensas de Astritas!\nPara más detalles y normas de participación, consulta las bases del evento.\nDetalles del evento: https://t.co/7ZB7hffUwu\nFecha límite de envío: 01/02/2027 (UTC+8)\n\n#WutheringWaves #WutheringWaves4ꓸ0 #NewFederation",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2136416668578423098",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaXnArNbsAAmN8U.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2136416698026623051",
+      "date": "2026-12-25T11:00:08Z",
+      "text": "Resolución de la anomalía en los puntos de «Vías estelares conectadas»\n\nQuerido/a Errante:\n\nTras el lanzamiento de la versión 4.0, hemos detectado que los puntos de viaje del evento de gratitud «Vías estelares conectadas» habían aumentado de forma anómala con respecto a los valores registrados antes del mantenimiento. Tras investigar la causa, hemos comprobado que la tarea «Obtén un personaje o un arma de 5 estrellas» había incluido por error los dos siguientes tipos de registros en el cálculo de los puntos acumulados:\n\nCaso 1: Desde la versión 3.4 hasta la actualidad, cada vez que obtenías un personaje de 5 estrellas que ya tenías, excepto Errante, se otorgaban por error 200 puntos de viaje.\nCaso 2: Tras el lanzamiento de la versión 4.0, el sistema contabilizó por error los registros de obtención de la Banda de ondas de Errante (Espectro/Destrucción/Aero) en los puntos de viaje, lo que pudo haber generado hasta 1800 puntos adicionales en este apartado.\n\nDebido al impacto de esta anomalía, estimamos que la resolución del problema se completará en un plazo de 10 días laborables a partir de la publicación de este anuncio. Durante este periodo, auditaremos y recalcularemos simultáneamente los puntos acumulados de forma anómala. Una vez finalizada la corrección, los puntos de viaje volverán a acumularse con normalidad y los puntos afectados se ajustarán de acuerdo con los resultados de la auditoría.\nLas recompensas desbloqueadas de forma anticipada debido a esta anomalía se gestionarán según las siguientes reglas:\n\nRecompensas ya reclamadas: Se conservarán tras la corrección. Cuando los puntos acumulados posteriormente vuelvan a alcanzar el requisito de desbloqueo de una recompensa ya reclamada, no podrás reclamarla de nuevo.\nRecompensas no reclamadas: Si, tras la corrección, los puntos siguen cumpliendo los requisitos de desbloqueo, podrás reclamarlas con normalidad. Si ya no se cumplen dichos requisitos, no podrás reclamarlas temporalmente, pero podrás hacerlo en cuanto los puntos acumulados posteriormente alcancen de nuevo el requisito correspondiente.\n\nLamentamos las molestias ocasionadas. Una vez finalizado por completo el proceso de resolución, enviaremos una compensación de «Astrita x160». La fecha de entrega de la compensación y el progreso de la resolución se comunicarán en el anuncio «Problemas conocidos y actualizaciones».\n¡Gracias por tu continuo apoyo a Wuthering Waves y por tu comprensión!\n\nEquipo de desarrollo de Wuthering Waves",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2136416698026623051",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaYPCylb0AA1FKF.jpg"
         }
       ]
     }
