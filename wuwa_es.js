@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2555 · Último tweet: 2026-12-24T11:30:02Z
+ * Tweets: 2557 · Último tweet: 2026-12-25T04:00:00Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-24T16:15:06Z",
-    "count": 2555,
+    "updated_at": "2026-12-25T04:15:04Z",
+    "count": 2557,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-24T11:30:02Z",
+    "last": "2026-12-25T04:00:00Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31853,6 +31853,30 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2136038875399356416/vid/avc1/1920x1080/kjOgJ9ewiruAcJrC.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2136175075489726546",
+      "date": "2026-12-24T19:00:00Z",
+      "text": "Que la añoranza se esconda entre las líneas de una carta.\nQue al mundo nunca le falte esa ternura.\n\n¡Gracias a @mintificial por su fantástico trabajo!\n\n#WutheringWaves #WutheringWavesES #Anna #Lucielle",
+      "type": "TEXTO",
+      "url": "https://x.com/WW_ES_Official/status/2136175075489726546"
+    },
+    {
+      "id": "2136310970494673269",
+      "date": "2026-12-25T04:00:00Z",
+      "text": "PARA ANNA: Una carta con un persistente aroma a plantas\n\nEspero que esta carta te llegue bien. Y también espero que estés a salvo y seas feliz, pase lo que pase.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna https://t.co/Vju9nnIG70",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2136310970494673269",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaWbPKubUAAn7nc.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaWbP25aIAAy84N.jpg"
         }
       ]
     }
