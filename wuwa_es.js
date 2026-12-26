@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2559 · Último tweet: 2026-12-25T11:00:08Z
+ * Tweets: 2560 · Último tweet: 2026-12-26T04:00:00Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-25T16:15:05Z",
-    "count": 2559,
+    "updated_at": "2026-12-26T04:15:05Z",
+    "count": 2560,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-25T11:00:08Z",
+    "last": "2026-12-26T04:00:00Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31497,6 +31497,10 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2134847698473992193/vid/avc1/2340x1080/maF9pdZYaX6NBxLE.mp4?tag=29"
+        },
+        {
+          "kind": "video",
+          "url": "https://video-cf.twimg.com/amplify_video/2134847698473992193/vid/avc1/2340x1080/maF9pdZYaX6NBxLE.mp4?tag=29"
         }
       ]
     },
@@ -31548,6 +31552,10 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2134916021266046976/vid/avc1/1080x1920/G8GsU_aJ4GyAf-TS.mp4?tag=29"
+        },
+        {
+          "kind": "video",
+          "url": "https://video-cf.twimg.com/amplify_video/2134916021266046976/vid/avc1/1080x1920/G8GsU_aJ4GyAf-TS.mp4?tag=29"
         }
       ]
     },
@@ -31600,6 +31608,10 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2135048185102151680/vid/avc1/1080x1920/DtuknXYYTgAFA4Ma.mp4?tag=29"
+        },
+        {
+          "kind": "video",
+          "url": "https://video-cf.twimg.com/amplify_video/2135048185102151680/vid/avc1/1080x1920/DtuknXYYTgAFA4Ma.mp4?tag=29"
         }
       ]
     },
@@ -31903,6 +31915,23 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HaYPCylb0AA1FKF.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2136673358896935032",
+      "date": "2026-12-26T04:00:00Z",
+      "text": "PARA ANNA: ¡Bip! Mensajes de WavesLine de Gatita\n\nPensar en tu estudio hace que lo eche un poco de menos. ¡Cuando vuelva a visitarte, te prometo que me quedaré leyendo sin decir ni mu!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna https://t.co/pDUQt91MI4",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2136673358896935032",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaaERJ-acAAusoc.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaaERyjbYAAimbp.jpg"
         }
       ]
     }
