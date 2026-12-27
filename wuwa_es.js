@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2563 · Último tweet: 2026-12-27T03:00:02Z
+ * Tweets: 2564 · Último tweet: 2026-12-27T10:00:00Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-27T04:15:04Z",
-    "count": 2563,
+    "updated_at": "2026-12-27T16:15:04Z",
+    "count": 2564,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-27T03:00:02Z",
+    "last": "2026-12-27T10:00:00Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31983,6 +31983,19 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/tweet_video/Haebzg4a4AAtXHq.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2137126341464240285",
+      "date": "2026-12-27T10:00:00Z",
+      "text": "✦Sierra Búfalo✦\n\nSierra Búfalo es una tierra de la frontera occidental donde confluyen los vestigios de la Guerra de la Antigua Federación, una naturaleza indómita y generaciones de espíritu pionero. Lejos del rígido orden social de Ciudad Cúpula, esta región se mantiene al margen del control del gobierno de la Nueva Federación y de los poderes corporativos. Sus recursos sin explotar prometen tanto fortuna como peligro, atrayendo a todo tipo de facciones y oportunistas a sus vastas tierras.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2137126341464240285",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaecACTagAEwxkM.jpg"
         }
       ]
     }
