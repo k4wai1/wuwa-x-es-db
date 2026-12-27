@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2560 · Último tweet: 2026-12-26T04:00:00Z
+ * Tweets: 2563 · Último tweet: 2026-12-27T03:00:02Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-26T04:15:05Z",
-    "count": 2560,
+    "updated_at": "2026-12-27T04:15:04Z",
+    "count": 2563,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-26T04:00:00Z",
+    "last": "2026-12-27T03:00:02Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31932,6 +31932,57 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HaaERyjbYAAimbp.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2136763972757950816",
+      "date": "2026-12-26T10:00:04Z",
+      "text": "[Invitación... ACEPTADA]\nHace un día estupendo, ¿te apetece dar una vuelta en coche luego?\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna https://t.co/KHwMhRt0to",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2136763972757950816",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2136730066201751552/vid/avc1/1080x1920/tnT0MvMdiW3bBGAU.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2136779066137358375",
+      "date": "2026-12-26T11:00:03Z",
+      "text": "Canal nocturno de Podcast Pionero | Anna\n\nSírveme otra copa y hazme compañía. \nHasta el alba, permaneceré a tu lado durante esta larga noche.\n\n※Aviso: haz clic en el icono CC para activar los subtítulos y disfrutar de una mejor experiencia.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2136779066137358375",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2136740262412247040/vid/avc1/1920x1080/1FQ81AZogSQyulW8.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2137020652376965159",
+      "date": "2026-12-27T03:00:02Z",
+      "text": "Antropoceno de poslamento: Amenazas — Satoris\n\nEl más poderoso de los Buscadores de Oro, que decidió cargar con todo sobre sus hombros.\n\n▼Consulta el enlace para más información: https://t.co/5PE8guJk0M\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 https://t.co/IyKjKKV4yl",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2137020652376965159",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaebxsQbMAAEnde.jpg"
+        },
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/tweet_video/HaebxsYaQAAGQzS.mp4"
+        },
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/tweet_video/HaebyknakAAYPOj.mp4"
+        },
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/tweet_video/Haebzg4a4AAtXHq.mp4"
         }
       ]
     }
