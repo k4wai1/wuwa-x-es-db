@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2564 · Último tweet: 2026-12-27T10:00:00Z
+ * Tweets: 2565 · Último tweet: 2026-12-28T03:00:03Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-27T16:15:04Z",
-    "count": 2564,
+    "updated_at": "2026-12-28T04:15:03Z",
+    "count": 2565,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-27T10:00:00Z",
+    "last": "2026-12-28T03:00:03Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -31996,6 +31996,19 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HaecACTagAEwxkM.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2137383048106963363",
+      "date": "2026-12-28T03:00:03Z",
+      "text": "«El principio es ▋▋».\n\n#WutheringWaves #WutheringWavesES https://t.co/KyP8sga87H",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2137383048106963363",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaecZg1asAAPXAg.jpg"
         }
       ]
     }
