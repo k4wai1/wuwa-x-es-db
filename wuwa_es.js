@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2565 · Último tweet: 2026-12-28T03:00:03Z
+ * Tweets: 2566 · Último tweet: 2026-12-28T12:12:56Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-28T04:15:03Z",
-    "count": 2565,
+    "updated_at": "2026-12-28T16:15:04Z",
+    "count": 2566,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-28T03:00:03Z",
+    "last": "2026-12-28T12:12:56Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -32009,6 +32009,19 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HaecZg1asAAPXAg.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2137522185459978736",
+      "date": "2026-12-28T12:12:56Z",
+      "text": "Wuthering Waves Capítulo Nueva Federación OST Vol.1 «Rustbound Trail, Westbound»\n\nWuthering Waves Capítulo Nueva Federación OST Vol.1 «Rustbound Trail, Westbound» ya está disponible en Spotify, Apple Music y otras plataformas. ¡Disfruta de este cautivador viaje de sonidos resonantes!\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2137522185459978736",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2137516760316387328/vid/avc1/1920x1080/14aIlVkpLGMOfWCH.mp4?tag=29"
         }
       ]
     }
