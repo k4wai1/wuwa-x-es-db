@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2566 · Último tweet: 2026-12-28T12:12:56Z
+ * Tweets: 2568 · Último tweet: 2026-12-29T03:05:00Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-28T16:15:04Z",
-    "count": 2566,
+    "updated_at": "2026-12-29T04:15:04Z",
+    "count": 2568,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-28T12:12:56Z",
+    "last": "2026-12-29T03:05:00Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -32022,6 +32022,32 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2137516760316387328/vid/avc1/1920x1080/14aIlVkpLGMOfWCH.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2137745432935637388",
+      "date": "2026-12-29T03:00:03Z",
+      "text": "█ █ █: █ █\n\n«Fui testigo de cómo lo salvaje se transformaba en civilización... y de cómo llegué a ser yo misma». — Amethyst\n\nArchivo\u003e\u003e \nMoviéndose a través del tiempo, alejada de la multitud, atestigua y experimenta el devenir de este mundo en primera persona. Por motivos aún desconocidos, actúa sola.\n\n#WutheringWaves #WutheringWavesES #Amethyst",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2137745432935637388",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HaoCPzwaMAAW5y2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2137746679470448792",
+      "date": "2026-12-29T03:05:00Z",
+      "text": "█ █ █: █ █ — Amethyst\n\nForte\u003e\u003e Bucle de cuerdas\nUsando cuerdas, desata los límites de todas las cosas. Usando cristales, puede invertir y modificar sus distintas fases. Aquello mismo que transporta y emite Resonancia también la confina, la borra.\nLas concentraciones de energía se dispersan, se estancan y vuelven a reunirse... Perseverancia, decadencia, muerte y renacimiento: extremos de oposición aparente convergen en un único bucle infinito.\n\n#WutheringWaves #WutheringWavesES #Amethyst",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2137746679470448792",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2137524377323556864/vid/avc1/1080x1920/kvboA1fpWS348fTp.mp4?tag=29"
         }
       ]
     }
