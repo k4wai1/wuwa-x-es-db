@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2570 · Último tweet: 2026-12-30T03:05:00Z
+ * Tweets: 2572 · Último tweet: 2026-12-30T08:00:02Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-30T04:15:05Z",
-    "count": 2570,
+    "updated_at": "2026-12-30T16:15:06Z",
+    "count": 2572,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-30T03:05:00Z",
+    "last": "2026-12-30T08:00:02Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -32074,6 +32074,32 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2137868124456390656/vid/avc1/1080x1920/9jZW4Ez0WJR3aVj7.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2138153106710139308",
+      "date": "2026-12-30T06:00:00Z",
+      "text": "Mascota de escritorio de Wuthering Waves Wuwa Tappo | Nuevos resonadores\n\n¡Bip, bip! ¡Nueva actualización disponible! ¡Wuwa Tappo trae nuevos personajes!\n\nSerie clásica: Anna, Lucielle\nColección de vestuario: Hiyuki - Lune Noire\nSerie CHUBBY: Anna, Lucielle\nSerie Pixel: Anna, Lucielle\nSerie de colaboración con creadores: Miratsu: Anna, Lucielle\nSerie de colaboración con creadores: ARE: Anna, Lucielle\n\nMás resonadores están a punto de aterrizar en tu escritorio. ¡No te pierdas las adorables incorporaciones que están por llegar!\n\nDescarga Wuwa Tappo: https://t.co/H1k8jbpKpm\n\n#WutheringWaves #WutheringWavesES #WuwaTappo",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2138153106710139308",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/Hawq6o_bQAA7VXV.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2138183313281921480",
+      "date": "2026-12-30T08:00:02Z",
+      "text": "«Huellas del pasado» Evento casual\n\n¿Cómo es la Nueva Federación? Unas pocas palabras jamás bastarían para describirla.\nLlévate estas viejas fotografías y busca los lugares que aparecen en ellas. Recorre la Nueva Federación por tu cuenta y conserva en tu memoria lo que veas con tus propios ojos.\n\n✦Duración del evento✦\n31/12/2026 04:00 - 14/01/2027 03:59 (hora del servidor)\n\n✦Recompensas del evento✦\nAstrita ×400, Poción de Resonancia premium ×9, Núcleo de energía premium ×6, Tubo Sellado premium ×6, Suministro avanzado de falsificación: Nueva Federación x14, Caja de materiales avanzada: Nueva Federación x28 y Moneda Caparazón ×280,000.\n\n✦Requisitos de participación✦\nAlcanza el nivel de Unión 8 y llega a Viejo Edén durante la misión principal «Lamento de herrumbre ósea» (capítulo V, acto I).\n\n✦Detalles del evento✦\n· Una vez que comience el evento, Lucilla propondrá dos encargos cada día.\n· Cada encargo incluye una fotografía. Utiliza la imagen que te proporcione Lucilla para deducir en qué lugar del mapa fue tomada. Cuanto más se aproxime tu estimación a la ubicación real, mayor será tu puntuación. Puedes intentarlo tantas veces como sea necesario hasta alcanzar la puntuación perfecta de 100 puntos.\n· Fíjate en detalles como el paisaje, la dirección desde la que se tomó la fotografía y otras pistas que te ayuden a acotar la ubicación.\n· Al alcanzar la puntuación perfecta, se desbloqueará la ubicación correspondiente. Después, tendrás que desplazarte hasta allí dentro del juego y utilizar la Cámara con zoom para recrear la escena de la fotografía y completar el encargo.\n\n※ Este evento no está disponbile en modo co-op.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2138183313281921480",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/Has86tVa4AAHzA9.jpg"
         }
       ]
     }
