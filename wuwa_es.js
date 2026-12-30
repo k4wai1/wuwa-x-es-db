@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2568 · Último tweet: 2026-12-29T03:05:00Z
+ * Tweets: 2570 · Último tweet: 2026-12-30T03:05:00Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-29T04:15:04Z",
-    "count": 2568,
+    "updated_at": "2026-12-30T04:15:05Z",
+    "count": 2570,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-29T03:05:00Z",
+    "last": "2026-12-30T03:05:00Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -32048,6 +32048,32 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2137524377323556864/vid/avc1/1080x1920/kvboA1fpWS348fTp.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2138107818473308427",
+      "date": "2026-12-30T03:00:02Z",
+      "text": "Antropoceno de poslamento: Estrellas cruzadas\n\n«Surgí de una lluvia de sangre, y a ella volveré». — Cairn\n\nArchivo\u003e\u003e \nCazador siempre al acecho en los márgenes de la Nueva Federación. Ocultando su rostro e identidad tras una máscara, no suele hablar de su pasado. Todo cuanto se sabe de él es que persigue incansablemente a quienes aún no han pagado por sus pecados.\n\n#WutheringWaves #WutheringWavesES #Cairn",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2138107818473308427",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/Has6rxlbAAAT0n6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2138109068246204577",
+      "date": "2026-12-30T03:05:00Z",
+      "text": "Antropoceno de poslamento: Estrellas cruzadas — Cairn\n\nForte\u003e\u003e Pavor terrestre\nParece ser portador de un Forte modificado. Es especialmente sensible a las moléculas de agua que le rodean; es capaz de formar filos a partir de ellas e incluso de «surcarlas» hasta convertirse en una entidad escalofriante cuya mera presencia en tierra firme resulta pavorosa. Así castiga a su presa, entre tonos rojo carmesí.\nAdemás de su origen desconocido, le rodea un halo de misterio. Su dominio del «agua» parece ir más allá de la lluvia y las corrientes subterráneas... Allí donde haya un rastro de pecado, el pavor acecha, como una sombra.\n\n#WutheringWaves #WutheringWavesES #Cairn",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2138109068246204577",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2137868124456390656/vid/avc1/1080x1920/9jZW4Ez0WJR3aVj7.mp4?tag=29"
         }
       ]
     }
