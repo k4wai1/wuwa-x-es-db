@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2576 · Último tweet: 2026-12-31T04:05:00Z
+ * Tweets: 2578 · Último tweet: 2026-12-31T11:00:04Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-31T04:15:04Z",
-    "count": 2576,
+    "updated_at": "2026-12-31T16:15:09Z",
+    "count": 2578,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-31T04:05:00Z",
+    "last": "2026-12-31T11:00:04Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -32152,6 +32152,32 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2138239866601377792/vid/avc1/1080x1920/KEC8pwaZvsUxnGj3.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2138575899226436025",
+      "date": "2026-12-31T10:00:01Z",
+      "text": "Atesora estos momentos inolvidables y, al sonar las campanadas, demos juntos la bienvenida al nuevo año.\n\n#WutheringWaves #WutheringWavesES https://t.co/ryILV07Z4c",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2138575899226436025",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HayOTz4a8AA0_Pg.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2138591010640769430",
+      "date": "2026-12-31T11:00:04Z",
+      "text": "✦ Cartelera de enero: Hogueras y manzanas asadas\n\n#WutheringWaves #WutheringWavesES #Anna #Lucielle https://t.co/mBY3164PIS",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2138591010640769430",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HayOgo4aUAAdJIV.jpg"
         }
       ]
     }
