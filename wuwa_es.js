@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2572 · Último tweet: 2026-12-30T08:00:02Z
+ * Tweets: 2576 · Último tweet: 2026-12-31T04:05:00Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-30T16:15:06Z",
-    "count": 2572,
+    "updated_at": "2026-12-31T04:15:04Z",
+    "count": 2576,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-30T08:00:02Z",
+    "last": "2026-12-31T04:05:00Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -32100,6 +32100,58 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/Has86tVa4AAHzA9.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2138470204107526383",
+      "date": "2026-12-31T03:00:02Z",
+      "text": "Vista previa del personaje | Amethyst\n\nAtributo: Gelio\nArma: Mandoble\n\n#WutheringWaves #WutheringWavesES #Amethyst https://t.co/AJAJ2arMx9",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2138470204107526383",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HayMucobIAAQ9YK.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2138471455390404929",
+      "date": "2026-12-31T03:05:00Z",
+      "text": "Vista previa del personaje | Amethyst\n\n«Hacia lo desconocido, rumbo a un nuevo yo».\n\n#WutheringWaves #WutheringWavesES #Amethyst https://t.co/vCA1GAoJhF",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2138471455390404929",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2138239408071659520/vid/avc1/1080x1920/e7LJsgyTXvotxwV9.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2138485302947693050",
+      "date": "2026-12-31T04:00:02Z",
+      "text": "Vista previa del personaje | Cairn\n\nAtributo: Aero\nArma: Brazales\n\n#WutheringWaves #WutheringWavesES #Cairn https://t.co/65oo3bUnoM",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2138485302947693050",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/HayNq0qbIAAce4_.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2138486554146574339",
+      "date": "2026-12-31T04:05:00Z",
+      "text": "Vista previa del personaje | Cairn\n\n«Los tiburones jamás rehúyen el oleaje».\n\n#WutheringWaves #WutheringWavesES #Cairn https://t.co/XCuKxmPxg4",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2138486554146574339",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2138239866601377792/vid/avc1/1080x1920/KEC8pwaZvsUxnGj3.mp4?tag=29"
         }
       ]
     }
