@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2581 · Último tweet: 2027-01-01T04:00:03Z
+ * Tweets: 2582 · Último tweet: 2027-01-01T05:00:03Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2027-01-01T04:15:05Z",
-    "count": 2581,
+    "updated_at": "2027-01-01T16:15:04Z",
+    "count": 2582,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2027-01-01T04:00:03Z",
+    "last": "2027-01-01T05:00:03Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -32217,6 +32217,19 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2138545200465362944/vid/avc1/1920x1080/76SsD2wapltNU0ju.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2138862797999989009",
+      "date": "2027-01-01T05:00:03Z",
+      "text": "Cinemáticas de Wuthering Waves | Ahora o nunca\n\n«Dime, ¿te gustan los wésterns?»\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 https://t.co/LT9v1JhqHC",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2138862797999989009",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2138540342244970496/vid/avc1/1920x1080/htzoc7MVRgSceKqg.mp4?tag=29"
         }
       ]
     }
