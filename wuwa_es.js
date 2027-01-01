@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2578 · Último tweet: 2026-12-31T11:00:04Z
+ * Tweets: 2581 · Último tweet: 2027-01-01T04:00:03Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2026-12-31T16:15:09Z",
-    "count": 2578,
+    "updated_at": "2027-01-01T04:15:05Z",
+    "count": 2581,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2026-12-31T11:00:04Z",
+    "last": "2027-01-01T04:00:03Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -32178,6 +32178,45 @@ var WUWA_ES = {
         {
           "kind": "imagen",
           "url": "https://pbs.twimg.com/media/HayOgo4aUAAdJIV.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2138772202992664675",
+      "date": "2026-12-31T23:00:04Z",
+      "text": "Diez… once… ¡doce!\n\n—¡Mmm… mmm, mmm!\n—Tranquila, gatita. Termina de masticar las uvas y luego me cuentas.\n\nErrante, ¿qué deseo pedirás cuando suene la duodécima campanada?\n¡Que las doce uvas de la suerte te traigan doce meses de alegría y nuevas aventuras! ✨\n\n🎁 ¡Sigue a @WW_ES_Official y comparte tu deseo en los comentarios! Elegiremos al azar a 5 Errantes y cada uno recibirá una tarjeta regalo digital de $20.\n\n#WutheringWaves #WutheringWavesES #Anna #Lucielle",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2138772202992664675",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/tweet_video/Ha5jvPGaUAAryZI.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2138832624512815187",
+      "date": "2027-01-01T03:00:09Z",
+      "text": "Serie oficial de cómics de Wuthering Waves | Melodías Secretas - Nueva Federación «Anna»\n\n«Esto se está quedando un poco estrecho, ¿no? Haré que preparen otra habitación».\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna https://t.co/kTqrcf2PTs",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2138832624512815187",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/Ha2jECuboAA3Hnv.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2138847696739803149",
+      "date": "2027-01-01T04:00:03Z",
+      "text": "Cinemáticas de Wuthering Waves | Sueños del pasado desenfocados\n\nFue cuando el fuego de los disparos me pasó silbando junto a los oídos y las balas destrozaron mis ideales... Fue entonces cuando los sueños de mi infancia perecieron en un lodazal de sangre y lágrimas.\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna",
+      "type": "VIDEO",
+      "url": "https://x.com/WW_ES_Official/status/2138847696739803149",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://video.twimg.com/amplify_video/2138545200465362944/vid/avc1/1920x1080/76SsD2wapltNU0ju.mp4?tag=29"
         }
       ]
     }
