@@ -1,14 +1,14 @@
 /* WUWA X ES — Archivo de tweets de https://x.com/WW_ES_Official
  * Generado automáticamente por wuwa-x-es-archive. NO EDITAR A MANO.
- * Tweets: 2582 · Último tweet: 2027-01-01T05:00:03Z
+ * Tweets: 2583 · Último tweet: 2027-01-02T03:00:05Z
  * Fuente: https://x.com/WW_ES_Official
  */
 var WUWA_ES = {
   "meta": {
-    "updated_at": "2027-01-01T16:15:04Z",
-    "count": 2582,
+    "updated_at": "2027-01-02T04:15:04Z",
+    "count": 2583,
     "first": "2023-08-19T00:00:00Z",
-    "last": "2027-01-01T05:00:03Z",
+    "last": "2027-01-02T03:00:05Z",
     "source": "https://x.com/WW_ES_Official",
     "generated_by": "wuwa-x-es-archive"
   },
@@ -32230,6 +32230,23 @@ var WUWA_ES = {
         {
           "kind": "video",
           "url": "https://video.twimg.com/amplify_video/2138540342244970496/vid/avc1/1920x1080/htzoc7MVRgSceKqg.mp4?tag=29"
+        }
+      ]
+    },
+    {
+      "id": "2139194993520832689",
+      "date": "2027-01-02T03:00:05Z",
+      "text": "«¡WUWA! Errante» — Una exmédica excesivamente protectora\n\nNinguna herida es demasiado leve como para no tratarla.\n\nCómic de cuatro viñetas por: @parang9494\n\n#NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna https://t.co/Fu8VBrBbyS",
+      "type": "IMAGEN",
+      "url": "https://x.com/WW_ES_Official/status/2139194993520832689",
+      "media": [
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/Ha2nBSNbcAA3Kjz.jpg"
+        },
+        {
+          "kind": "imagen",
+          "url": "https://pbs.twimg.com/media/Ha2nCMXbQAAnmps.jpg"
         }
       ]
     }
